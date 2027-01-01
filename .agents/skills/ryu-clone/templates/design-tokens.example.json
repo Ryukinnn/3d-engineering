@@ -1,0 +1,22 @@
+{
+  "roles": {
+    "background": "#111318",
+    "surface": "#1B1F27",
+    "border": "#343B48",
+    "text": "#F4F6FA",
+    "muted": "#A9B1BE",
+    "accent": "#B6D7FF",
+    "on_accent": "#101923",
+    "danger": "#D84B4B",
+    "success": "#31966D",
+    "warning": "#B98430"
+  },
+  "type_scale": {"xs": 12, "sm": 14, "base": 16, "lg": 20, "xl": 28, "display": 40},
+  "spacing": {"1": 4, "2": 8, "3": 12, "4": 16, "6": 24, "8": 32},
+  "radius": {"sm": 4, "md": 8, "lg": 12},
+  "pairs": [
+    {"name": "body text on background", "foreground": "#F4F6FA", "background": "#111318", "minimum": 4.5},
+    {"name": "muted text on background", "foreground": "#A9B1BE", "background": "#111318", "minimum": 4.5},
+    {"name": "button text on accent", "foreground": "#101923", "background": "#B6D7FF", "minimum": 4.5}
+  ]
+}

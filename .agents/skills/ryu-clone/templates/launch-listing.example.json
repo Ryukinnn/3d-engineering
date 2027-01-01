@@ -1,0 +1,5 @@
+{
+  "avoid_names": ["Original Product", "Original Company"],
+  "app_store": {"name": "Your App", "subtitle": "A clear value proposition", "promotional_text": "", "keywords": "", "description": "Describe the real product and its real features."},
+  "google_play": {"title": "Your App", "short_description": "A clear value proposition", "full_description": "Describe the real product and its real features."}
+}

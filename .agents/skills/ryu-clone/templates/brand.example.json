@@ -1,0 +1,7 @@
+{
+  "product_name": "Your Original Product Name",
+  "avoid_names": ["Original Product", "Original Company"],
+  "avoid_domains": ["original.example"],
+  "avoid_colours": ["#123456"],
+  "notes": "Only include source marks/terms that must not remain in the independent product."
+}

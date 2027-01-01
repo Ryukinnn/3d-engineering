@@ -1,0 +1,2 @@
+id,area,feature,priority,original,clone,source_url,original_observation,evidence,notes
+F001,core,Primary core flow,must,yes,no,https://example.com/public-docs,Observed public flow,replica/recon.md,Record viewport/state and test evidence

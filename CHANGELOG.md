@@ -1,0 +1,30 @@
+# Changelog
+
+## 1.5.0 — 2027-01-02
+- Added `/RyuDesignBlender` for Blender-centric modeling, sculpting, retopology, UV/PBR, character rigging/skinning, weapon/prop asset creation, authored VFX assets, and export/round-trip QA.
+- Preserved all 28 original unique techniques and added the 10 image-derived techniques as a separate supplemental layer (38 total), with automatic per-task evaluation, implementation evidence, and deeper VFX production guidance.
+- Added `/RyuClone` as one clean-room skill consolidating the eleven internal workflow phases reviewed from the MIT-licensed `replica-skill` repository. The integration is not a literal git clone or wholesale source redistribution; the upstream license notice is preserved.
+- Extended installer, alias, validator, CI, README, integration-map, and regression-test coverage to four skills across Codex, Claude Code, Antigravity, and OpenCode. Installers safely skip identical skill content and automatically back up changed managed folders/aliases before updating.
+- Preserved domain boundaries: Blender remains a DCC; animation owns authored video/cinematics; game engines own gameplay/runtime; HyperFrames, Stitch, and Sculta remain optional integrations.
+
+
+## 1.4.0 — 2027-01-01
+- Added default real-life / photorealistic production targets: 4K UHD and 16:9, with truthful capability and hardware checks.
+- Added explicit application/engine selection for both skills, including `Other`, and removed website/browser output as an implicit default.
+- Upgraded the 28 unique techniques from passive reference material to automatic per-task evaluation, implementation, and evidence-based coverage reporting.
+- Added a shared task registry and single-instance 60-second watchdog with deterministic dedupe keys, heartbeat monitoring, recorded-error alerts, safe recovery guidance, and truthful host-runtime compatibility checks.
+- Added optional Sculta parametric-modeling guidance while preserving Blender's DCC role and the target game engine's runtime role.
+- Preserved exactly two skills and the existing host-native invocation forms: `/RyuAnimation` and `/RyuGames3D` on Claude Code/OpenCode, `$ryu-animation` and `$ryu-games-3d` on Codex, and `/<skill-id>` on Antigravity.
+
+
+## 1.2.0 — 2026-12-31
+
+- Extended the existing `/RyuAnimation` workflow with Blender production guidance for modeling, retopology, UVs, PBR, baking, rigging, facial work, animation, simulation, compositing, rendering, and export QA.
+- Added an optional HyperFrames bridge for frame-accurate HTML/CSS/JavaScript video graphics, footage editing, and MP4 finishing.
+- Extended `/RyuGames3D` with a Blender-to-engine asset contract covering LOD, collision proxies, export, and round-trip verification.
+- Added an optional Stitch UI design bridge for game menus, HUDs, inventory, and design-to-engine handoff; no API key or MCP dependency is bundled.
+- Added bundled headless Blender helpers for scene reports, mesh/texture QA, and preview image-sequence rendering.
+- Added integration map, third-party acknowledgements, examples, and expanded validation tests.
+- Kept the two existing Agent Skills and the `/RyuAnimation` / `/RyuGames3D` aliases; no new slash command was introduced.
+- Includes the Meshy.ai → Blender → render/game-engine workflows, Meshy generation limits, rig-readiness checks, import/export QA, credential safety, and asset provenance guidance from the prior release.
+- Includes the initial `ryu-animation` and `ryu-games-3d` Agent Skills, detailed technique catalog, PBR material vs PBR texture distinction, workflows, engine adaptation references, quality gates, briefs, examples, installers for Codex/Claude Code/Antigravity/OpenCode, package validation, and unit tests from the prior release.

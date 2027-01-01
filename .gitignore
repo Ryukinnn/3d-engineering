@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.blend1
+*.backup-*
+
+# Local task registry and watchdog logs
+.ryu/
+
+# Local recovery backups created by the v1.5 upgrade patcher
+.ryu-upgrade-backups/

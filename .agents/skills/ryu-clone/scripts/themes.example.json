@@ -1,0 +1,7 @@
+{
+  "performance": ["\\bslow\\b", "lag", "loading", "crash", "freeze"],
+  "billing": ["price", "billing", "refund", "cancel", "subscription"],
+  "usability": ["confusing", "hard to use", "cluttered", "workflow"],
+  "missing_feature": ["wish it had", "need support for", "missing", "please add"],
+  "requests": ["wish it had", "need support for", "please add", "would like to see"]
+}
