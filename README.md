@@ -28,6 +28,44 @@ Setiap skill punya ruang kerja dan tanggung jawab sendiri. Tujuannya sederhana: 
 
 Empat entry point publik: `/RyuAnimation`, `/RyuGames3D`, `/RyuDesignBlender`, dan `/RyuClone`. RyuClone menjalankan sebelas fase internal dalam satu skill; fase-fase tersebut bukan slash command tambahan.
 
+## Instalasi (mulai di sini)
+
+Pengguna baru **tidak perlu meng-clone repository, mengunduh ZIP, atau mencari folder skill secara manual**. Pasang skill langsung dari GitHub memakai GitHub CLI. Satu perintah memasang keempat skill sekaligus; panduan lengkap, pembaruan, fallback Codex, dan pemecahan masalah ada di [Install from GitHub](docs/INSTALL-FROM-GITHUB.md).
+
+Butuh GitHub CLI **v2.91.0 atau lebih baru** (fitur `gh skill` masih berstatus public preview). Contoh instalasi global untuk Codex:
+
+```bash
+gh skill install Ryukinnn/3d-engineering --all --allow-hidden-dirs --agent codex --scope user
+```
+
+Pilih satu perintah sesuai host yang kamu gunakan. `--scope user` memasang skill untuk akun pengguna; ganti menjadi `--scope project` bila hanya ingin memasang di workspace/repository aktif. `--all` memasang keempat skill, sedangkan `--allow-hidden-dirs` diperlukan karena sumber skill berada di `.agents/skills/`.
+
+| Host | ID agent untuk installer | Pemanggilan skill native |
+|---|---|---|
+| Codex | `codex` | `$ryu-animation`, `$ryu-games-3d`, `$ryu-design-blender`, `$ryu-clone` |
+| Claude Code | `claude-code` | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
+| Antigravity | `antigravity` | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
+| OpenCode | `opencode` | `@ryu-animation`, `@ryu-games-3d`, `@ryu-design-blender`, `@ryu-clone` |
+
+**Khusus Codex:** jika GitHub CLI tidak tersedia atau tidak sesuai dengan lingkungan, Codex juga memiliki skill bawaan `$skill-installer`. Minta skill tersebut memasang empat skill dari repository GitHub ini, dengan ID `ryu-animation`, `ryu-games-3d`, `ryu-design-blender`, dan `ryu-clone`. Jalur ini tetap mengikuti izin jaringan dan penulisan file dari host; bukan mekanisme untuk melewati sandbox.
+
+`gh skill install` memasang skill native, bukan alias command kustom `/RyuAnimation` dan sejenisnya. Alias uppercase Claude Code/OpenCode tetap disediakan untuk penggunaan repository dan installer proyek. Instalasi remote tidak memerlukan alias tersebut.
+
+**Memperbarui instalasi yang sudah ada:** tinjau perubahan lokal terlebih dahulu. Bila skill sebelumnya dipasang melalui GitHub CLI dan memiliki metadata sumber, gunakan `gh skill update`. Untuk mengganti instalasi lama yang tidak memiliki metadata sumber, jalankan ulang perintah instalasi dengan `--force` hanya setelah menyetujui bahwa file inti skill yang ada akan ditimpa. Jangan gunakan `--force` tanpa meninjau perubahan lokal.
+
+Jika agent menolak eksekusi terminal, jangan beralih otomatis ke full clone dan jangan meminta pengguna menyediakan path lokal. Minta izin menjalankan perintah remote install yang spesifik bila host menyediakan mekanisme persetujuan; jika kebijakan host tetap melarangnya, jelaskan batasan itu dan gunakan UI instalasi resmi yang tersedia. Skill tidak dapat melewati kebijakan sandbox host.
+
+
+
+**Verifikasi instalasi:** setelah perintah selesai, jalankan:
+
+```bash
+gh skill list --agent codex --scope user
+```
+
+Ganti `codex` dan `user` sesuai host serta scope yang dipilih. Pastikan daftar menampilkan empat ID: `ryu-animation`, `ryu-games-3d`, `ryu-design-blender`, dan `ryu-clone`. Perintah daftar resmi: [`gh skill list`](https://cli.github.com/manual/gh_skill_list).
+
+
 ## Memilih skill yang tepat
 
 - **Membuat film pendek, cinematic, trailer, atau animasi 3D?** Mulai dari `/RyuAnimation`.
@@ -113,37 +151,10 @@ Repository menyediakan skill portable di `.agents/skills/` dan konfigurasi peman
 
 | AI agent | Animasi | Game | Blender Design | Clone |
 |---|---|---|---|---|
-| Claude Code | `/RyuAnimation` | `/RyuGames3D` | `/RyuDesignBlender` | `/RyuClone` |
+| Claude Code | `/ryu-animation` | `/ryu-games-3d` | `/ryu-design-blender` | `/ryu-clone` |
 | Codex | `$ryu-animation` | `$ryu-games-3d` | `$ryu-design-blender` | `$ryu-clone` |
 | Antigravity | `/ryu-animation` | `/ryu-games-3d` | `/ryu-design-blender` | `/ryu-clone` |
-| OpenCode | `/RyuAnimation` | `/RyuGames3D` | `/RyuDesignBlender` | `/RyuClone` |
-
-## Install langsung dari GitHub
-
-Pengguna baru **tidak perlu meng-clone repository, mengunduh ZIP, atau mencari folder skill secara manual**. Jalur utama adalah memasang empat Agent Skill langsung dari GitHub memakai GitHub CLI. Panduan lengkap ada di [Install from GitHub](docs/INSTALL-FROM-GITHUB.md).
-
-Butuh GitHub CLI **v2.91.0 atau lebih baru** (fitur `gh skill` masih berstatus public preview). Contoh instalasi global untuk Codex:
-
-```bash
-gh skill install Ryukinnn/3d-engineering --all --allow-hidden-dirs --agent codex --scope user
-```
-
-Ganti `codex` dengan `claude-code`, `antigravity`, atau `opencode` untuk host lain. Untuk instalasi yang hanya berlaku pada workspace aktif, gunakan `--scope project`. Opsi `--all` mengambil keempat skill; `--allow-hidden-dirs` membuat CLI menemukan sumber di `.agents/skills/`.
-
-| Host | ID agent untuk installer | Pemanggilan skill native |
-|---|---|---|
-| Codex | `codex` | `$ryu-animation`, `$ryu-games-3d`, `$ryu-design-blender`, `$ryu-clone` |
-| Claude Code | `claude-code` | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
-| Antigravity | `antigravity` | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
-| OpenCode | `opencode` | `@ryu-animation`, `@ryu-games-3d`, `@ryu-design-blender`, `@ryu-clone` |
-
-**Khusus Codex:** jika GitHub CLI tidak tersedia atau tidak sesuai dengan lingkungan, Codex juga memiliki skill bawaan `$skill-installer`. Minta skill tersebut memasang empat skill dari repository GitHub ini, dengan ID `ryu-animation`, `ryu-games-3d`, `ryu-design-blender`, dan `ryu-clone`. Jalur ini tetap mengikuti izin jaringan dan penulisan file dari host; bukan mekanisme untuk melewati sandbox.
-
-`gh skill install` memasang skill native, bukan alias command kustom `/RyuAnimation` dan sejenisnya. Alias uppercase Claude Code/OpenCode tetap disediakan untuk penggunaan repository dan installer proyek. Instalasi remote tidak memerlukan alias tersebut.
-
-**Memperbarui instalasi yang sudah ada:** tinjau perubahan lokal terlebih dahulu. Bila skill sebelumnya dipasang melalui GitHub CLI dan memiliki metadata sumber, gunakan `gh skill update`. Untuk mengganti instalasi lama yang tidak memiliki metadata sumber, jalankan ulang perintah instalasi dengan `--force` hanya setelah menyetujui bahwa file inti skill yang ada akan ditimpa. Jangan gunakan `--force` tanpa meninjau perubahan lokal.
-
-Jika agent menolak eksekusi terminal, jangan beralih otomatis ke full clone dan jangan meminta pengguna menyediakan path lokal. Minta izin menjalankan perintah remote install yang spesifik bila host menyediakan mekanisme persetujuan; jika kebijakan host tetap melarangnya, jelaskan batasan itu dan gunakan UI instalasi resmi yang tersedia. Skill tidak dapat melewati kebijakan sandbox host.
+| OpenCode | `@ryu-animation` | `@ryu-games-3d` | `@ryu-design-blender` | `@ryu-clone` |
 
 ## Integrasi dan toolchain
 
@@ -218,4 +229,4 @@ Dokumentasi teknis v1.5.0:
 
 ---
 
-**3D Engineering v1.5.1** · Built by Ryukinnn.
+**3D Engineering v1.6.0** · Built by Ryukinnn.
