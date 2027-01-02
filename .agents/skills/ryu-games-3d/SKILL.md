@@ -10,6 +10,15 @@ metadata:
 
 # RyuGames3D
 
+## v1.6.0 deep reasoning, internet research and real-life default
+
+For every new game project or substantial new environment/character/material/gameplay feature, use the host's authorized browser/search capability to research both (1) real-world visual, physical and behavioral references and (2) official documentation for the detected engine/version/render pipeline. Create a task-local research-log.md from templates/research-log-v1.6.md. Record canonical source URLs, publisher, publication/update/access dates, claims supported, limits, cross-checks and asset-use permissions. Open original pages; image thumbnails and snippets are leads, not proof. Compare credible implementations, pre-mortem failure modes, build a playable greybox or visual prototype, inspect and revise before expanding content.
+
+The default look for a new 3D game is natural, grounded real-life / photorealistic presentation, unless the user explicitly requests a different style. Ground environment, scale, architecture, props, materials, lighting, camera, physics and character movement in evidence. Do not add random detail to imitate realism. Keep 2.5D sprite/cutout art direction when requested while preserving coherent world scale, lighting, depth, collision and motion.
+
+Follow references/deep-reasoning-and-research-v1.6.md and references/real-world-visual-standard-v1.6.md. Analyze as deeply as complexity and risk require, compare options and run adversarial QA; do not promise literally unlimited reasoning or perfect outcomes. If browsing is unavailable, log the blocker and identify assumptions rather than inventing sources or real-world facts.
+
+
 ## v1.6.0 mandatory evidence-gated production
 
 When invoked, read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/game-production-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md for any 2.5D/hybrid request. Before substantive implementation, inspect the actual engine/project and create design-decisions.md from templates/design-decisions-v1.6.md plus a technique-coverage.md copy of templates/technique-coverage-v1.6.md. Evaluate all 38 techniques; implement relevant ones in real project files and verify them in the target runtime. A playable game requires an executable core loop, input, camera, collision, feedback and recovery—not only a scene or mock-up. Use greybox proof before large environment/content work. Do not invent mechanics, level layouts or character behavior as observed facts; state creative assumptions and validate them. For 2.5D, explicitly define camera plane, depth lanes, billboard/facing, sorting, occlusion, collision proxies, lighting and animation sync.

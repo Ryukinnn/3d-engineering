@@ -42,5 +42,38 @@ class V160ProductionContractTests(unittest.TestCase):
         clone=(SKILLS/'ryu-clone'/'SKILL.md').read_text(encoding='utf-8')
         self.assertIn('does not consume or report the 38 3D techniques',clone)
 
+
+    def test_deep_reasoning_and_realism_docs_and_templates_exist(self):
+        for name in ('DEEP-REASONING-AND-RESEARCH-v1.6.md','REAL-WORLD-VISUAL-STANDARD-v1.6.md'):
+            self.assertTrue((ROOT/'docs'/name).is_file(),name)
+        for slug in ('ryu-animation','ryu-games-3d','ryu-design-blender'):
+            base=SKILLS/slug
+            for name in ('references/deep-reasoning-and-research-v1.6.md',
+                         'references/real-world-visual-standard-v1.6.md',
+                         'templates/research-log-v1.6.md'):
+                self.assertTrue((base/name).is_file(),f'{slug}/{name}')
+    def test_all_three_3d_skills_require_research_and_real_life_default(self):
+        for slug in ('ryu-animation','ryu-games-3d','ryu-design-blender'):
+            body=(SKILLS/slug/'SKILL.md').read_text(encoding='utf-8').casefold()
+            for marker in ('deep reasoning','authorized browser/search','research-log-v1.6.md',
+                           'real-life / photorealistic','real-world-visual-standard-v1.6.md'):
+                self.assertIn(marker,body,f'{slug}: {marker}')
+    def test_reasoning_protocol_avoids_unlimited_reasoning_claim(self):
+        body=(ROOT/'docs/DEEP-REASONING-AND-RESEARCH-v1.6.md').read_text(encoding='utf-8')
+        for marker in ('does not promise literally unlimited reasoning','publication/update/access dates',
+                       'image thumbnails are discovery leads','Stop when acceptance criteria pass',
+                       'Never invent citations'):
+            self.assertIn(marker,body)
+    def test_realism_standard_preserves_user_style_and_2_5d(self):
+        body=(ROOT/'docs/REAL-WORLD-VISUAL-STANDARD-v1.6.md').read_text(encoding='utf-8').casefold()
+        for marker in ('grounded real-life','unless the user explicitly asks','2.5d',
+                       'realism is not a filter','dimensions approximate'):
+            self.assertIn(marker,body)
+    def test_research_log_tracks_source_provenance(self):
+        body=(SKILLS/'ryu-animation'/'templates/research-log-v1.6.md').read_text(encoding='utf-8')
+        for marker in ('Canonical URL','Publication date','Updated date','Access date',
+                       'What it does not prove','License / usage notes','Conflicting evidence'):
+            self.assertIn(marker,body)
+
 if __name__=='__main__':
     unittest.main()

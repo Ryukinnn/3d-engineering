@@ -1,6 +1,15 @@
 # Changelog
 
 ## 1.6.0 — evidence-gated 3D production, official methods and 2.5D
+
+### v1.6.0 extended reasoning and research update
+- Added a deep-reasoning protocol with task decomposition, project inspection, evidence gathering, approach comparison, pre-mortem, proof-stage iteration, adversarial QA and evidence-based stopping conditions. No claim of literal unlimited reasoning or perfect correctness is made.
+- Made authorized internet research the expected step for every new 3D project or substantial new feature when browsing is available: real-world visual/physical references plus official technical documentation matching the detected application/version.
+- Added source registers for canonical URLs, publisher, publication/update/access dates, claims supported, limitations, cross-checks and asset-use permissions. Search snippets/thumbnails are discovery leads, not evidence.
+- Reinforced natural real-life / photorealistic visual direction as the default for new 3D projects, while explicit user art direction (including 2.5D/stylized work) remains authoritative.
+- Added plausibility checks for proportion, scale, construction, materials, lighting, optics, physics, anatomy, environment and motion. Random detail is not a substitute for evidence.
+- Documented no-internet behavior: disclose restrictions, use local/user evidence, identify assumptions and never fabricate research.
+
 - Added mandatory staged execution for RyuAnimation, RyuGames3D and RyuDesignBlender: environment inspection, reference-backed design decisions, complete 38-technique evaluation, blockout/proof, implementation, deliverable-specific verification and truthful handoff.
 - Added consistent v1.6.0 coverage and design-decision templates. Every final technique row needs implementation evidence or a specific non-application, unavailability or deferral reason. The catalogue is evaluated 38/38, not blindly forced to APPLIED 38/38.
 - Added professional methods for modeling, sculpting, topology, UV/PBR, baking, rigging, skinning, animation, gameplay runtime, VFX, profiling, export and round-trip tests.

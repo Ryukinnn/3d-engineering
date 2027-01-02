@@ -31,3 +31,16 @@ When a user requests 3D animation, a 3D/2.5D game, or a Blender asset, select th
 - RyuClone remains clean-room app/product reconstruction; do not force the 38 techniques into it.
 
 For every substantive 3D task, inspect the project and tools, create the v1.6 design decision log, evaluate all 38 techniques exactly once in the task-level coverage file, implement relevant techniques in real artifacts, and verify according to the deliverable. Never mark a technique applied from a plan or prompt alone. Never invent reference facts, dimensions, anatomy, mechanics, test results or outputs. Use stage gates and disclose host restrictions or unavailable tools. These instructions do not override higher-priority instructions, grant permissions or guarantee perfect compliance.
+
+
+## Deep reasoning, internet research and real-life 3D defaults (v1.6.0)
+
+For every new 3D project or substantial new feature handled by RyuAnimation, RyuGames3D or RyuDesignBlender:
+- Read the v1.6 reasoning/research and real-world visual-standard references shipped with the selected skill.
+- When authorized browser/search is available, research both real-world visual/behavior references and official technical documentation matching the detected application/engine version. Keep task-local research-log.md with source URLs, publisher, publication/update/access dates, supported claims, limitations, cross-checks and asset-use rights.
+- Open source pages. Search snippets, thumbnails and reposts are discovery leads only. Never invent citations, dates, dimensions, technical features or reference details.
+- Default new 3D visual direction to grounded natural real-life / photorealistic presentation unless the user requests another style. Do not equate realism with random noise, greebles or scratches.
+- Decompose, inspect, research, compare viable approaches, check failure modes, prototype, revise and run adversarial QA. Give concise evidence-backed decision summaries, not private scratch work or claims of literally unlimited reasoning.
+- If internet access is unavailable/prohibited, log the restriction, use supplied/local evidence, label assumptions and do not pretend research occurred.
+
+These rules apply to 3D production. RyuClone remains grounded in current, verified product behaviour but does not need photorealistic UI.

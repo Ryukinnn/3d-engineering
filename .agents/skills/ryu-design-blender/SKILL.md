@@ -9,6 +9,15 @@ metadata:
 ---
 # RyuDesignBlender
 
+## v1.6.0 deep reasoning, internet research and real-life default
+
+For every new asset/character/prop project or substantial new design direction, use the host's authorized browser/search capability to research real-world visual/construction/material/anatomy references and official Blender/engine/specification documentation for the detected versions. Create a task-local research-log.md from templates/research-log-v1.6.md. Record original source URLs, publisher, publication/update/access dates, exact observations, limits, cross-checks and asset licensing/usage notes. Open source pages; image thumbnails and snippets are only discovery leads. Compare modeling approaches, validate high-impact proportions and construction with blockouts/turntables, and inspect deformations before detailed production.
+
+The default look for a new 3D asset is natural, grounded real-life / photorealistic presentation, unless the user explicitly requests a different style. Use measured dimensions when available and label dimensions approximate otherwise. Research surface response, manufacturing logic, wear, anatomy and scale; never invent precise measurements, hidden construction or species anatomy as facts. Realism is not random greebles, scratches, noise or generic metallic trim.
+
+Follow references/deep-reasoning-and-research-v1.6.md and references/real-world-visual-standard-v1.6.md. Use careful analysis and verification warranted by the task, with evidence-based stop conditions. Do not promise literal unlimited reasoning, fabricate sources, hide uncertainty or claim a rig/export is proven without testing. If web access is unavailable, log the limitation and disclose assumptions.
+
+
 ## v1.6.0 mandatory evidence-gated asset production
 
 When invoked, read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/model-rig-production-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md where relevant. Inspect the existing .blend/asset project, Blender version, target application and export requirements before edits. Create design-decisions.md from templates/design-decisions-v1.6.md and copy templates/technique-coverage-v1.6.md to a complete 38-row technique-coverage.md before substantial modeling/rigging. Do not fabricate proportions, dimensions, anatomy, construction, topology, shader settings or rig behavior: use supplied/measured references, inspected files, official docs or clearly labeled original design choices. Block silhouette and main forms before detail; test rig deformation before claiming rig readiness; validate UVs/materials/textures and export round-trip. A beautiful render does not prove a valid mesh, rig or export. For runtime gameplay use RyuGames3D; this skill authors assets and their deliverable contracts.

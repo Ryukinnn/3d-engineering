@@ -19,6 +19,15 @@
 | Ref ID | File / URL / source | Owner / licence / permission | What is directly visible or documented | What it does NOT prove |
 |---|---|---|---|---|
 
+## Internet research
+- Research log: research-log.md
+- Browser/search capability and restrictions:
+- Research date:
+- Real-world visual references reviewed:
+- Official technical references reviewed:
+- Important facts cross-checked:
+- Sources/claims deliberately not used and why:
+
 ## Evidence classification
 - USER_SPECIFIED — directly requested by the user.
 - OBSERVED_IN_PROJECT — verified by inspecting the project/files.
