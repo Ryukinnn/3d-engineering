@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.0 — impact animation system
+
+- Added a dedicated 16-technique impact-animation system to RyuAnimation: Impact Animation, Impact Reaction, Hit Reaction, Anticipation & Follow-Through, Force & Weight Animation, Secondary Motion, Camera Shake, Shockwave Effect, Environmental Interaction, Debris Simulation, Dust Explosion, Ground Cracking, Pressure Wave Distortion, Object Displacement, Destruction Simulation, and Secondary Impact Effect.
+- Defined the techniques as separate, testable scene/timeline layers, with clear distinctions between hit acting and receiver response, visible shockwave geometry and optical pressure-wave distortion, structural destruction and post-break debris motion, and primary versus secondary impacts.
+- Added a synchronized impact-event contract, staged event choreography, DCC/engine implementation adapters, deterministic fallback approaches, performance guidance, simulation-cache checks, acceptance criteria, and source documentation.
+- Required RyuAnimation to evaluate all 16 techniques for every animation task and implement the complete stack by default for impact-oriented animation. Non-impact tasks must record why the stack is not activated; explicit user constraints and real tool limitations remain authoritative.
+- Added an impact-sequence brief and 16-row evidence template. All techniques must be connected to actual scene/timeline artifacts; prompt-only mentions do not count as implementation.
+- Kept the existing 38 general 3D techniques separate. RyuGames3D retains runtime game responsibilities, RyuDesignBlender may prepare supporting assets, and RyuClone remains outside the 3D/impact technique catalog.
+- Updated the unified four-skill package metadata, README, agent guidance, legacy validators and CI for v1.7.0.
+
 ## 1.6.0 — evidence-gated 3D production, official methods and 2.5D
 
 ### v1.6.0 extended reasoning and research update

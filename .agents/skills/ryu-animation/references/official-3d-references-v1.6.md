@@ -55,3 +55,8 @@ Research snapshot: 2027-01-02. These are primary vendor/specification sources, n
 - [Unreal Engine 5.9 — Control Rig](https://dev.epicgames.com/documentation/unreal-engine/control-rig-in-unreal-engine) — in-engine rig authoring and animation workflows.
 
 These are technical sources, not substitutes for subject-specific visual references. Research the exact object, creature, location, material or motion and record the original source and access date.
+
+
+## Impact animation sources (v1.7.0)
+
+See impact-animation-sources-v1.7.md for the dedicated official-source index covering Blender rigid bodies/fluids/cache, Unreal Chaos fracture/fields, Sequencer camera shakes and Niagara Fluids, Unity rigid-body forces/collision, and Godot rigid bodies/particles. Check project version and plugin state before depending on any feature.

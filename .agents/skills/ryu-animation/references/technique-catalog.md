@@ -186,3 +186,8 @@ For every technique, define a purpose, controls, implementation approach, verifi
 - Keep a cheaper fallback for unsupported features or target hardware.
 - Measure performance after representative peak events, not only an empty scene.
 - Record whether each technique is implemented, partially supported, simulated, baked, or not run.
+
+
+## v1.7.0 impact animation extension
+
+The general catalog above retains the 38 shared 3D techniques. For any authored impact sequence, also load impact-animation-v1.7.md and apply its separate 16-technique impact stack. Keep its dedicated coverage sheet separate from the general technique-coverage report. The impact extension defines implementation, timing, fallbacks and proof for each technique.

@@ -23,7 +23,7 @@ Read the selected skill's `SKILL.md` and only the relevant references for the re
 
 ## Executing 3D Engineering skills
 
-When a user requests 3D animation, a 3D/2.5D game, or a Blender asset, select the matching skill and read its complete SKILL.md plus v1.6.0 references before implementation.
+When a user requests 3D animation, a 3D/2.5D game, or a Blender asset, select the matching skill and read its complete SKILL.md plus the v1.6 references before implementation; for authored impact animation, also load the v1.7 impact reference and templates.
 
 - RyuAnimation: authored cinematic/video, character/object animation and render pipeline.
 - RyuGames3D: interactive game runtime, including 2.5D worlds with 2D sprite/cutout/flipbook characters.
@@ -42,5 +42,11 @@ For every new 3D project or substantial new feature handled by RyuAnimation, Ryu
 - Default new 3D visual direction to grounded natural real-life / photorealistic presentation unless the user requests another style. Do not equate realism with random noise, greebles or scratches.
 - Decompose, inspect, research, compare viable approaches, check failure modes, prototype, revise and run adversarial QA. Give concise evidence-backed decision summaries, not private scratch work or claims of literally unlimited reasoning.
 - If internet access is unavailable/prohibited, log the restriction, use supplied/local evidence, label assumptions and do not pretend research occurred.
+
+## Impact animation production (v1.7.0)
+
+For every animation request routed to RyuAnimation, read references/impact-animation-v1.7.md and evaluate all 16 impact techniques. If the requested animation contains a hit, strike, collision, fall, landing, blast, knockback, break, collapse or other forceful contact, build the full coordinated 16-layer impact stack by default and create the v1.7 impact brief/coverage files alongside the general v1.6 design and 38-technique coverage records. Each technique must connect to an actual scene object, rig, timeline track, simulation, particle system, material or camera layer and have inspectable evidence. Do not count a prompt mention or one generic explosion as multiple implementations. Use deterministic authored/procedural fallbacks when native solvers are unavailable, and disclose what was not actually simulated or rendered. For genuinely non-impact animation, evaluate all 16 and document why they are not activated rather than adding unrelated destruction. Explicit user constraints remain authoritative.
+
+RyuGames3D remains responsible for interactive runtime game effects; RyuDesignBlender may create the supporting breakable surfaces, fragments, collision proxies and rigs; RyuAnimation owns authored impact/cinematic timing and rendered shots. RyuClone remains outside this system.
 
 These rules apply to 3D production. RyuClone remains grounded in current, verified product behaviour but does not need photorealistic UI.
