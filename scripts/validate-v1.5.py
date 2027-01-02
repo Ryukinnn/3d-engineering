@@ -113,6 +113,19 @@ def main():
  for host in ('Codex','Claude Code','Antigravity','OpenCode'):
   if host not in adapters: fail(f'runtime adapter docs missing {host}')
  if not (ROOT/'licenses/REPLICA-SKILL-MIT-LICENSE.txt').is_file(): fail('missing upstream MIT license notice')
- print('PASS: four skills, 38 techniques, VFX, RyuClone, aliases, idempotent auto-backup installers, and third-party notice')
+ # Remote-first install contract: all public users can install from GitHub without cloning this repo.
+ install_doc=ROOT/'docs/INSTALL-FROM-GITHUB.md'
+ if not install_doc.is_file(): fail('missing direct-from-GitHub installation guide')
+ install_text=install_doc.read_text(encoding='utf-8')
+ agents_doc=ROOT/'AGENTS.md'
+ if not agents_doc.is_file(): fail('missing repository-level agent install guidance')
+ agents_text=agents_doc.read_text(encoding='utf-8')
+ for marker in ('gh skill install Ryukinnn/3d-engineering','--all','--allow-hidden-dirs','--agent codex','--agent claude-code','--agent antigravity','--agent opencode','--scope user','--scope project'):
+  if marker not in install_text: fail(f'remote install guide missing {marker}')
+ for marker in ('Do not ask the user to clone/download','--all --allow-hidden-dirs','Never bypass sandbox policy'):
+  if marker not in agents_text: fail(f'AGENTS.md missing installation policy: {marker}')
+ readme=(ROOT/'README.md').read_text(encoding='utf-8')
+ if 'docs/INSTALL-FROM-GITHUB.md' not in readme: fail('README does not link the remote install guide')
+ print('PASS: four skills, 38 techniques, VFX, RyuClone, aliases, auto-backup installers, remote GitHub install guidance, and third-party notice')
  return 0
 if __name__=='__main__': raise SystemExit(main())

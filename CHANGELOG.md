@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.1 — remote installation and agent-discovery reliability
+- Added a remote-first GitHub installation path using `gh skill install`, including explicit discovery of the hidden `.agents/skills/` directory and all four agent targets.
+- Added repository-level AI-agent guidance that forbids asking normal users to clone/download the repository or locate a local folder as the default installation remedy.
+- Clarified host permission handling: request approval for the exact install command when available; never bypass terminal policy or claim unverified installation.
+- Updated platform support and README guidance to distinguish native skill installs from optional uppercase Claude Code/OpenCode command aliases.
+- Kept Bash and PowerShell local-maintainer installers as optional source-tree workflows and documented their automatic backup behavior.
+
+
 ## 1.5.0 — 2027-01-02
 - Added `/RyuDesignBlender` for Blender-centric modeling, sculpting, retopology, UV/PBR, character rigging/skinning, weapon/prop asset creation, authored VFX assets, and export/round-trip QA.
 - Preserved all 28 original unique techniques and added the 10 image-derived techniques as a separate supplemental layer (38 total), with automatic per-task evaluation, implementation evidence, and deeper VFX production guidance.

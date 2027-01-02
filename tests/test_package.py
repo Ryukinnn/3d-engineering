@@ -140,3 +140,33 @@ class PackageTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+    def test_remote_github_install_guide_covers_all_four_agents(self):
+        guide = (ROOT / 'docs/INSTALL-FROM-GITHUB.md').read_text(encoding='utf-8')
+        agents = (ROOT / 'AGENTS.md').read_text(encoding='utf-8')
+        readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+        for marker in (
+            'gh skill install Ryukinnn/3d-engineering',
+            '--all',
+            '--allow-hidden-dirs',
+            '--agent codex',
+            '--agent claude-code',
+            '--agent antigravity',
+            '--agent opencode',
+            '--scope user',
+            '--scope project',
+        ):
+            self.assertIn(marker, guide)
+        self.assertIn('docs/INSTALL-FROM-GITHUB.md', readme)
+        self.assertIn('Do not ask the user to clone/download', agents)
+        self.assertIn('Never bypass sandbox policy', agents)
+
+    def test_auto_installer_backup_and_remote_install_docs_are_consistent(self):
+        bash = (ROOT / 'scripts/install.sh').read_text(encoding='utf-8')
+        ps = (ROOT / 'scripts/install.ps1').read_text(encoding='utf-8')
+        platform = (ROOT / 'docs/PLATFORM-SUPPORT-v1.5.md').read_text(encoding='utf-8')
+        self.assertIn('changed managed folders are still backed up', bash)
+        self.assertIn('changed managed folders are still backed up', ps)
+        self.assertIn('remote installation', platform.lower())
+        self.assertIn('does not copy those optional command-alias files', platform.lower())
