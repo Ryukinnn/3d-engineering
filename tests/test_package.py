@@ -138,9 +138,6 @@ class PackageTests(unittest.TestCase):
         self.assertIn('Ryukinnn', (SKILLS / 'ryu-games-3d' / 'SKILL.md').read_text(encoding='utf-8'))
 
 
-if __name__ == '__main__':
-    unittest.main()
-
 
     def test_remote_github_install_guide_covers_all_four_agents(self):
         guide = (ROOT / 'docs/INSTALL-FROM-GITHUB.md').read_text(encoding='utf-8')
@@ -174,4 +171,7 @@ if __name__ == '__main__':
         self.assertIn('changed managed folders are still backed up', bash)
         self.assertIn('changed managed folders are still backed up', ps)
         self.assertIn('remote installation', platform.lower())
-        self.assertIn('does not copy those optional command-alias files', platform.lower())
+        self.assertIn("does not install the repository's separate uppercase custom-command alias files", platform.lower())
+
+if __name__ == '__main__':
+    unittest.main()
