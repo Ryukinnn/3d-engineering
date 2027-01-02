@@ -83,6 +83,9 @@ def check_technique_coverage() -> None:
     expansion = ROOT / "docs" / "TECHNIQUE-EXPANSION-v1.5.md"
     if expansion.is_file():
         text += "\n" + expansion.read_text(encoding="utf-8")
+    execution = ROOT / "docs" / "TECHNIQUE-EXECUTION-v1.6.md"
+    if execution.is_file():
+        text += "\n" + execution.read_text(encoding="utf-8")
     matrix_text = matrix.read_text(encoding="utf-8")
     for technique in REQUIRED_TECHNIQUES:
         if technique.lower() not in text.lower():
@@ -122,6 +125,8 @@ def main() -> None:
         ROOT / "tools/blender/scene_report.py",
         ROOT / "tools/blender/asset_qa.py",
         ROOT / "tools/blender/render_preview.py",
+        ROOT / "docs/TECHNIQUE-EXECUTION-v1.6.md",
+        ROOT / "docs/2.5D-PRODUCTION-v1.6.md",
     ]:
         if not required_ref.is_file():
             fail(f"Missing integration reference/tool: {required_ref.relative_to(ROOT)}")

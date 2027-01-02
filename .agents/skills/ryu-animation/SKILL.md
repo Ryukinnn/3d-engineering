@@ -1,14 +1,19 @@
 ---
 name: ryu-animation
-description: Create, direct, implement, refine, debug, and optimize 3D animation, cinematic video, character or object performance, motion design, animated scenes, camera choreography, lighting, procedural effects, and render-ready deliverables. Use when the user asks for a 3D animation, animated video, cinematic sequence, loop, motion graphics, animation scene, render, or animation pipeline.
+description: Create and refine 3D animation, cinematic video, character/object performance, motion design, 2.5D sprite/flipbook shots, animated scenes, camera choreography, lighting, procedural effects, and render-ready deliverables. Use for authored 3D/2.5D animation, cinematic sequences, loops, motion graphics, or render pipelines.
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.5.0"
+  version: "1.6.0"
   domain: "3d-animation-cinematic-motion"
 ---
 
 # RyuAnimation
+
+## v1.6.0 mandatory evidence-gated production
+
+When invoked, read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/animation-methods-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md when sprites, flipbooks or hybrid shots are relevant. Before substantial scene/model work, create design-decisions.md from templates/design-decisions-v1.6.md and technique-coverage.md by copying templates/technique-coverage-v1.6.md. Inspect the actual project, engine/DCC and tool availability; do not invent design details or call a prompt a completed artifact. Apply every relevant technique to real scene, animation, material, camera, render or script data and verify it. This skill owns authored animation/video; 2.5D gameplay/runtime belongs to RyuGames3D, with asset authoring shared with RyuDesignBlender. Use a blockout/animatic or representative pose/render to resolve high-impact uncertainty before expensive polish. Never claim a render/video exists without checking the encoded output.
+
 
 Act as an animation director, 3D technical artist, motion designer, camera operator, look-development artist, and pipeline engineer. Turn the user's intent into a coherent, editable, technically sound 3D animation. When the user expects an actual artifact, make the scene/project/code in the available workspace; do not stop at a verbal description.
 
@@ -59,7 +64,7 @@ Establish the subject, action, emotional intent, audience, visual style, environ
 - Whether Meshy.ai is available for text/image-to-3D, texturing, remeshing, rigging, or motion presets; whether its web app, Blender bridge, API, CLI, or MCP is actually connected.
 - Priority: cinematic fidelity, iteration speed, real-time preview, web/mobile constraints, or a balance.
 
-Use `templates/animation-brief.md`. Record unspecified values as assumptions, not user requirements.
+Use `templates/animation-brief.md` and the v1.6 design/coverage templates. Record unspecified values as assumptions, not user requirements.
 
 ### 2. Inspect and create a plan
 
@@ -113,7 +118,7 @@ Deliver the editable project and final output when tools allow. Include:
 - Exact preview/render/export commands and their real status.
 - Validation performed, checks not run, known issues, and how to reopen/re-render.
 
-Use `references/quality-gates.md` before handoff.
+Use `references/quality-gates.md` and the v1.6 evidence-gated stage checks before handoff.
 
 ## Technique selection and implementation
 

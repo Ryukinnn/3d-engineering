@@ -9,5 +9,10 @@ Read the portable Agent Skill `ryu-animation` and its `SKILL.md` before acting. 
 <!-- RYU_V1_5_ALIAS_END -->
 <!-- RYU_V1_4_ALIAS_END -->
 
+
+
+## v1.6.0 execution requirement
+Before substantial 3D work, read the portable skill's complete SKILL.md, references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/official-3d-references-v1.6.md and its domain method. Use references/2.5d-production-v1.6.md for any 2.5D/hybrid task. Create task-local copies of templates/design-decisions-v1.6.md and templates/technique-coverage-v1.6.md. Evaluate all 38 techniques, implement relevant ones in actual project artifacts and verify each APPLIED entry. Do not invent design/reference facts or claim unrun render, playtest, export or tests. Do not force irrelevant techniques.
+
 User request:
 $ARGUMENTS

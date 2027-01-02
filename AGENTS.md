@@ -19,3 +19,15 @@ When a user asks to install 3D Engineering from GitHub, use the remote installat
 ## Running skills
 
 Read the selected skill's `SKILL.md` and only the relevant references for the requested task. Preserve its domain boundary and report what was actually implemented and verified. A skill being present in the repository is not evidence that it has been installed into another host.
+
+
+## Executing 3D Engineering skills
+
+When a user requests 3D animation, a 3D/2.5D game, or a Blender asset, select the matching skill and read its complete SKILL.md plus v1.6.0 references before implementation.
+
+- RyuAnimation: authored cinematic/video, character/object animation and render pipeline.
+- RyuGames3D: interactive game runtime, including 2.5D worlds with 2D sprite/cutout/flipbook characters.
+- RyuDesignBlender: modeling, sculpting, UV/PBR, rigging/skinning, props, weapons and authored VFX assets.
+- RyuClone remains clean-room app/product reconstruction; do not force the 38 techniques into it.
+
+For every substantive 3D task, inspect the project and tools, create the v1.6 design decision log, evaluate all 38 techniques exactly once in the task-level coverage file, implement relevant techniques in real artifacts, and verify according to the deliverable. Never mark a technique applied from a plan or prompt alone. Never invent reference facts, dimensions, anatomy, mechanics, test results or outputs. Use stage gates and disclose host restrictions or unavailable tools. These instructions do not override higher-priority instructions, grant permissions or guarantee perfect compliance.

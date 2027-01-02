@@ -56,8 +56,8 @@ def main() -> int:
     for folder, heading in EXPECTED.items():
         skill_dir = SKILL_ROOT / folder
         skill_file = skill_dir / "SKILL.md"
-        if not skill_file.is_file() or version_of(skill_file) not in ("1.4.0", "1.5.0"):
-            fail(f"{folder} SKILL.md is missing or not version 1.4.0 or 1.5.0")
+        if not skill_file.is_file() or version_of(skill_file) not in ("1.4.0", "1.5.0", "1.6.0"):
+            fail(f"{folder} SKILL.md is missing or not version 1.4.0, 1.5.0 or 1.6.0")
         skill_text = skill_file.read_text(encoding="utf-8")
         if "RYU_V1_4_POLICY_START" not in skill_text:
             fail(f"{folder} is missing the v1.4 production policy block")
@@ -151,8 +151,8 @@ def main() -> int:
         if term.lower() not in watchdog_doc.lower():
             fail(f"Watchdog protocol is missing: {term}")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    if not re.search(r"^\s*(?:\*\*Versi:\*\*|Versi:)\s*1\.5\.[01]\s*$", readme, re.M):
-        fail("README version must remain on the v1.5 release line (1.5.0 or 1.5.1)")
+    if not re.search(r"^\s*(?:\*\*Versi:\*\*|Versi:)\s*(?:1\.5\.[01]|1\.6\.0)\s*$", readme, re.M):
+        fail("README version must be a supported 1.5.x or 1.6.0 release")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     if "## 1.4.0 — 2027-01-01" not in changelog:
         fail("CHANGELOG.md does not contain the v1.4.0 release entry")
