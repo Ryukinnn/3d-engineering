@@ -40,7 +40,7 @@ class V170ImpactAnimationTests(unittest.TestCase):
 
     def test_distinct_layers_are_not_collapsed(self):
         guide=(ROOT/'docs/IMPACT-ANIMATION-v1.7.md').read_text(encoding='utf-8').casefold()
-        for phrase in ('pressure-wave distortion','structural separation','debris simulation',
+        for phrase in ('pressure-wave distortion','breakup of the parent object','debris simulation',
                        'secondary impact effect'):
             self.assertIn(phrase,guide)
 

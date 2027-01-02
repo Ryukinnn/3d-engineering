@@ -50,7 +50,7 @@ def main() -> int:
         if name.casefold() not in skill.casefold(): fail(f'RyuAnimation entrypoint does not declare: {name}')
     rows=[line for line in template.splitlines() if line.startswith('| ') and line.count('|')>=8]
     if len(rows)!=17: fail(f'impact coverage template must have header plus 16 rows, found {len(rows)}')
-    for marker in ('shared event record','Secondary Impact Effect','Pressure Wave Distortion',
+    for marker in ('one event record','Secondary Impact Effect','Pressure Wave Distortion',
                    'Destruction Simulation','Debris Simulation','deterministic'):
         if marker.casefold() not in guide.casefold(): fail(f'impact guide missing production contract marker: {marker}')
     for marker in ('evaluate all 16','complete 16-layer impact stack','impact-sequence-coverage-v1.7.md',
