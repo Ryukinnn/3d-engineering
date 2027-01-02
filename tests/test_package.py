@@ -148,6 +148,9 @@ if __name__ == '__main__':
         readme = (ROOT / 'README.md').read_text(encoding='utf-8')
         for marker in (
             'gh skill install Ryukinnn/3d-engineering',
+            'v2.91.0',
+            'Codex native fallback',
+            '@skill-id',
             '--all',
             '--allow-hidden-dirs',
             '--agent codex',
@@ -161,6 +164,8 @@ if __name__ == '__main__':
         self.assertIn('docs/INSTALL-FROM-GITHUB.md', readme)
         self.assertIn('Do not ask the user to clone/download', agents)
         self.assertIn('Never bypass sandbox policy', agents)
+        self.assertIn('$skill-installer', agents)
+        self.assertIn('@skill-id', agents)
 
     def test_auto_installer_backup_and_remote_install_docs_are_consistent(self):
         bash = (ROOT / 'scripts/install.sh').read_text(encoding='utf-8')

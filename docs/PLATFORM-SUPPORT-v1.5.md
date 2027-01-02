@@ -11,7 +11,7 @@ Target hosts remain Codex, Claude Code, Antigravity, and OpenCode. The repositor
 
 ## Recommended: install straight from GitHub
 
-Users do not need to clone this repository, download its ZIP, or identify a local folder. Use GitHub CLI v2.90.0+ and install the repository's four skills directly:
+Users do not need to clone this repository, download its ZIP, or identify a local folder. Use GitHub CLI v2.91.0+ and install the repository's four skills directly:
 
 ```bash
 gh skill install Ryukinnn/3d-engineering --all --allow-hidden-dirs --agent codex --scope user
@@ -47,7 +47,11 @@ If an agent host denies terminal/network execution, the agent must not try to by
 | Antigravity | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` | Uses lowercase native skill IDs |
 | OpenCode | Native skill IDs; agent can load them from its skill source | Uppercase aliases are supplied under `.opencode/commands/` for repository/installer use |
 
-The remote `gh skill install` path installs Agent Skills. It does not install the repository's separate uppercase custom-command alias files. Those aliases are optional convenience commands, not prerequisites for using the skills.
+The remote `gh skill install` path installs Agent Skills. It does not install the repository's separate uppercase custom-command alias files. Those aliases are optional convenience commands, not prerequisites for using the skills. OpenCode's native skill invocation is `@skill-id` (e.g. `@ryu-animation`), not a slash command.
+
+## Codex native fallback
+
+Codex includes `$skill-installer`, which can be prompted to download skills from other repositories. When GitHub CLI is unavailable, ask it to install the four IDs from `Ryukinnn/3d-engineering`. This still depends on the host allowing the required network and filesystem operations.
 
 ## Local maintainer installer
 

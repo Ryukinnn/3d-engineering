@@ -4,7 +4,7 @@
 - Added a remote-first GitHub installation path using `gh skill install`, including explicit discovery of the hidden `.agents/skills/` directory and all four agent targets.
 - Added repository-level AI-agent guidance that forbids asking normal users to clone/download the repository or locate a local folder as the default installation remedy.
 - Clarified host permission handling: request approval for the exact install command when available; never bypass terminal policy or claim unverified installation.
-- Updated platform support and README guidance to distinguish native skill installs from optional uppercase Claude Code/OpenCode command aliases.
+- Updated platform support and README guidance to distinguish native skill installs from optional uppercase Claude Code/OpenCode command aliases; corrected OpenCode's native `@skill-id` invocation and documented Codex's `$skill-installer` fallback.
 - Kept Bash and PowerShell local-maintainer installers as optional source-tree workflows and documented their automatic backup behavior.
 
 

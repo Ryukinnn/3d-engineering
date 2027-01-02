@@ -4,7 +4,7 @@ This is the recommended installation path for normal users. **You do not need to
 
 ## Requirements
 
-- GitHub CLI **v2.90.0 or newer**.
+- GitHub CLI **v2.91.0 or newer**.
 - Network access to GitHub.
 - A host terminal policy that allows the specific installation command.
 
@@ -12,7 +12,7 @@ The `gh skill` command is currently a GitHub CLI public-preview feature; its opt
 
 ## Install all four skills for one agent
 
-Use one command for the host you are installing into. These examples install globally for the current user:
+Use one command for the host you are installing into. These examples install globally for the current user. GitHub CLI v2.91.0 is the minimum because this repository stores its source in a hidden `.agents/` directory and the 2.91 release added hidden-directory discovery plus expanded agent-host support.
 
 ### Codex
 
@@ -52,7 +52,7 @@ For a later update:
    gh skill update --dry-run
    ```
 
-   Then update only the intended skill IDs, or use `gh skill update --all` when updating all managed skills is intended.
+   Then update only these source-tracked skill IDs: `ryu-animation ryu-games-3d ryu-design-blender ryu-clone`. Use `gh skill update --all` only when updating every managed skill from every repository is intended.
 
 2. When older skills were installed by another method and have no GitHub provenance metadata, GitHub CLI may not know their original source. Review any local edits and back up custom changes first. Only then use the same install command with `--force`, for example:
 
@@ -71,9 +71,15 @@ GitHub CLI supports the `--all`, `--allow-hidden-dirs`, `--agent`, `--scope`, an
 | Codex | `$ryu-animation`, `$ryu-games-3d`, `$ryu-design-blender`, `$ryu-clone` |
 | Claude Code | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
 | Antigravity | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
-| OpenCode | Native skill IDs; use its skill picker/invocation for the installed lowercase IDs |
+| OpenCode | `@ryu-animation`, `@ryu-games-3d`, `@ryu-design-blender`, `@ryu-clone` |
 
 The uppercase custom commands `/RyuAnimation`, `/RyuGames3D`, `/RyuDesignBlender`, and `/RyuClone` are separate repository/installer aliases for Claude Code and OpenCode. A remote `gh skill install` installs the four native Agent Skills; it does not copy those optional command-alias files.
+
+For OpenCode, the native skill mechanism is `@skill-id` (for example, `@ryu-animation`), not an uppercase slash command. The uppercase slash aliases are separate custom commands.
+
+## Codex native fallback
+
+Codex includes the built-in `$skill-installer` skill and its official documentation says it can be prompted to download skills from other repositories. When the GitHub CLI is unavailable, ask `$skill-installer` to install all four named skill IDs from `Ryukinnn/3d-engineering`. It must not stop after installing only the first two. This route is still subject to the host's network and file-write permissions; it does not bypass them.
 
 ## When an agent is blocked by terminal policy
 

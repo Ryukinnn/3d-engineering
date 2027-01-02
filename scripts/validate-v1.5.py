@@ -120,9 +120,9 @@ def main():
  agents_doc=ROOT/'AGENTS.md'
  if not agents_doc.is_file(): fail('missing repository-level agent install guidance')
  agents_text=agents_doc.read_text(encoding='utf-8')
- for marker in ('gh skill install Ryukinnn/3d-engineering','--all','--allow-hidden-dirs','--agent codex','--agent claude-code','--agent antigravity','--agent opencode','--scope user','--scope project'):
+ for marker in ('gh skill install Ryukinnn/3d-engineering','v2.91.0','--all','--allow-hidden-dirs','--agent codex','--agent claude-code','--agent antigravity','--agent opencode','--scope user','--scope project','Codex native fallback','@skill-id'):
   if marker not in install_text: fail(f'remote install guide missing {marker}')
- for marker in ('Do not ask the user to clone/download','--all --allow-hidden-dirs','Never bypass sandbox policy'):
+ for marker in ('Do not ask the user to clone/download','--all --allow-hidden-dirs','Never bypass sandbox policy','$skill-installer','@skill-id'):
   if marker not in agents_text: fail(f'AGENTS.md missing installation policy: {marker}')
  readme=(ROOT/'README.md').read_text(encoding='utf-8')
  if 'docs/INSTALL-FROM-GITHUB.md' not in readme: fail('README does not link the remote install guide')
