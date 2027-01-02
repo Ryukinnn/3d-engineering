@@ -4,11 +4,19 @@ description: Create and refine 3D animation, cinematic video, character/object p
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.6.0"
+  version: "1.7.0"
   domain: "3d-animation-cinematic-motion"
 ---
 
 # RyuAnimation
+
+## v1.7.0 mandatory impact-animation system
+
+For every animation request, read references/impact-animation-v1.7.md and evaluate all 16 impact techniques: Impact Animation, Impact Reaction, Hit Reaction, Anticipation & Follow-Through, Force & Weight Animation, Secondary Motion, Camera Shake, Shockwave Effect, Environmental Interaction, Debris Simulation, Dust Explosion, Ground Cracking, Pressure Wave Distortion, Object Displacement, Destruction Simulation, and Secondary Impact Effect. This is an additional animation-specific set; keep the existing 38 general 3D techniques and their coverage file separate.
+
+When a task contains a strike, hit, collision, fall, landing, blast, knockback, smash, break, collapse, shockwave or destructive contact, implement the complete 16-layer impact stack by default. Copy templates/impact-sequence-brief-v1.7.md and templates/impact-sequence-coverage-v1.7.md into the task workspace. All 16 must be connected to the actual scene/timeline and evidenced; use deterministic authored/procedural fallbacks when a native solver is unavailable. Do not merely list techniques in a prompt or count one generic explosion as several techniques. For a genuinely non-impact animation, evaluate all 16 and record why the stack is not activated instead of injecting unrelated destruction. Respect explicit user constraints and report actual blockers; never claim a simulation or render that was not run and checked.
+
+Read references/impact-animation-sources-v1.7.md for official technical source pointers. Inspect the installed DCC/engine, version, plugins, permissions and simulation cache before selecting an implementation.
 
 ## v1.6.0 deep reasoning, internet research and real-life default
 
@@ -21,7 +29,7 @@ Follow references/deep-reasoning-and-research-v1.6.md and references/real-world-
 
 ## v1.6.0 mandatory evidence-gated production
 
-When invoked, read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/animation-methods-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md when sprites, flipbooks or hybrid shots are relevant. Before substantial scene/model work, create design-decisions.md from templates/design-decisions-v1.6.md and technique-coverage.md by copying templates/technique-coverage-v1.6.md. Inspect the actual project, engine/DCC and tool availability; do not invent design details or call a prompt a completed artifact. Apply every relevant technique to real scene, animation, material, camera, render or script data and verify it. This skill owns authored animation/video; 2.5D gameplay/runtime belongs to RyuGames3D, with asset authoring shared with RyuDesignBlender. Use a blockout/animatic or representative pose/render to resolve high-impact uncertainty before expensive polish. Never claim a render/video exists without checking the encoded output.
+When invoked, read references/impact-animation-v1.7.md for the 16 impact layers, and read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/animation-methods-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md when sprites, flipbooks or hybrid shots are relevant. Before substantial scene/model work, create design-decisions.md from templates/design-decisions-v1.6.md and technique-coverage.md by copying templates/technique-coverage-v1.6.md. Inspect the actual project, engine/DCC and tool availability; do not invent design details or call a prompt a completed artifact. Apply every relevant technique to real scene, animation, material, camera, render or script data and verify it. This skill owns authored animation/video; 2.5D gameplay/runtime belongs to RyuGames3D, with asset authoring shared with RyuDesignBlender. Use a blockout/animatic or representative pose/render to resolve high-impact uncertainty before expensive polish. For impact-oriented shots, use the v1.7 brief/coverage templates in addition to the general 38-technique files. Never claim a render/video exists without checking the encoded output.
 
 
 Act as an animation director, 3D technical artist, motion designer, camera operator, look-development artist, and pipeline engineer. Turn the user's intent into a coherent, editable, technically sound 3D animation. When the user expects an actual artifact, make the scene/project/code in the available workspace; do not stop at a verbal description.
@@ -44,6 +52,9 @@ Act as an animation director, 3D technical artist, motion designer, camera opera
 <!-- RYU_V1_4_POLICY_END -->
 
 ## Mission and decision boundary
+
+For impact-oriented animation, the dedicated v1.7 system is mandatory: all 16 layers are evaluated on every animation request and implemented together for impact scenes unless the brief explicitly constrains a layer. The goal is a coherent, causally linked event—not 16 unrelated visual effects.
+
 
 Make motion readable, expressive, physically or stylistically convincing, and temporally stable. Use the smallest set of techniques that achieves the requested result. This skill is for authored animation, cinematic video, motion design, animated product/character scenes, and render pipelines. For interactive gameplay, runtime input, collision, game loops, or a shippable game, use `ryu-games-3d` instead (or pair both skills if the request includes both a cinematic and an interactive game).
 
