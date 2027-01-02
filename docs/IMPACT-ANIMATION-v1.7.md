@@ -6,7 +6,7 @@ This is the authored-animation system for strikes, hits, collisions, falls, heav
 
 RyuAnimation must read this reference and evaluate all 16 techniques for every animation task. When an impact event is in scope, the 16 techniques are one coordinated production stack, not an optional menu: implement all of them in actual scene/timeline artifacts by default. A prompt, storyboard label, TODO, unused asset or generic explosion is not implementation.
 
-For genuinely non-impact tasks (quiet dialogue, idle loop, product turntable, etc.), evaluate all 16 and document why the stack is not activated. Do not inject unrelated destruction. Explicit user constraints remain authoritative.
+For genuinely non-impact tasks (quiet dialogue, idle loop, product turntable, etc.), evaluate all 16 and document why the stack is not activated. Do not inject a destructive event into an unrelated animation. Explicit user constraints remain authoritative.
 
 For each impact task:
 1. Copy the impact-sequence-brief-v1.7.md and impact-sequence-coverage-v1.7.md templates into the task workspace. Keep the general 38-technique technique-coverage.md separate.
@@ -58,7 +58,7 @@ Agent Skills do not install a physics engine, enable plugins, grant permissions,
 ### 08. Shockwave Effect
 **Purpose:** visible expanding spatial front from the contact.
 **Implement:** create a ring, shell, mesh band, particle front or volume boundary oriented to the receiver normal; animate radius, thickness, opacity and falloff.
-**Verify:** correct origin and scale, plausible intersection with geometry, no fade pop. This visible shell is separate from Pressure Wave Distortion.
+**Verify:** correct origin and scale, plausible intersection with geometry, no fade pop. This visible shell is separate from pressure-wave distortion.
 
 ### 09. Environmental Interaction
 **Purpose:** show the surrounding set responding to the event.
