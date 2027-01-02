@@ -6,7 +6,7 @@
 
 **A practical toolkit for 3D production and clean-room product reconstruction**
 
-**Versi:** 1.5.1  
+**Versi:** 1.6.0  
 Agent Skills · MIT License
 
 **By Ryukinnn**
@@ -22,7 +22,7 @@ Setiap skill punya ruang kerja dan tanggung jawab sendiri. Tujuannya sederhana: 
 | Skill | ID | Fokus |
 |---|---|---|
 | **RyuAnimation** | `ryu-animation` | Animasi karakter dan objek, cinematic, camera work, motion design, lighting, look development, simulasi, compositing, dan render video. |
-| **RyuGames3D** | `ryu-games-3d` | Game 3D interaktif: gameplay systems, player controller, physics, collision, world building, runtime VFX, UI, optimisasi, dan build. |
+| **RyuGames3D** | `ryu-games-3d` | Game 3D/2.5D interaktif: gameplay systems, player controller, physics, collision, world building, runtime VFX, UI, optimisasi, dan build. |
 | **RyuDesignBlender** | `ryu-design-blender` | Modeling dan sculpting, retopology, UV, PBR materials, character creation, armature, skin weights, rigging, props, weapons, serta VFX assets. |
 | **RyuClone** | `ryu-clone` | Analisis produk dan rekonstruksi aplikasi secara clean-room: feature mapping, architecture, design system, implementation, backend, testing, parity, feedback, dan release preparation. |
 
@@ -36,6 +36,21 @@ Empat entry point publik: `/RyuAnimation`, `/RyuGames3D`, `/RyuDesignBlender`, d
 - **Menganalisis dan membangun alternatif sebuah aplikasi atau produk digital?** Gunakan `/RyuClone`.
 
 Untuk pekerjaan 3D, skill akan menentukan engine atau tool yang sesuai dengan jenis output. Animasi dan game tidak otomatis diasumsikan sebagai proyek website atau browser. Pilihan engine ditentukan berdasarkan kebutuhan proyek; pilihan `Other` tersedia untuk toolchain khusus.
+
+## Apa yang berubah di v1.6.0
+
+### Produksi 3D berbasis bukti
+Tiga skill produksi 3D kini memakai gerbang wajib: pemeriksaan proyek dan kemampuan host, design decision log berbasis referensi, evaluasi 38/38 teknik, blockout/greybox/animatic, implementasi pada artefak nyata, validasi berdasarkan jenis hasil, dan laporan akhir. Setiap teknik memiliki status, alasan, lokasi implementasi serta bukti. Teknik yang tidak relevan tidak dipaksakan; teknik relevan tidak boleh hanya disebut dalam rencana lalu diklaim selesai.
+
+### Metode produksi resmi dan 2.5D
+v1.6.0 memperluas workflow modeling, sculpting, retopology, UV/PBR, rigging/skinning, animasi, gameplay runtime, VFX, export dan round-trip QA dengan rujukan primer Blender, Unreal Engine, Unity, Godot serta spesifikasi Khronos glTF. Dukungan dokumentasi bukan bukti bahwa tool/plugin terpasang; skill wajib memeriksa versi dan kondisi proyek.
+
+2.5D memiliki workflow tersendiri: sprite/flipbook di dunia 3D, fixed-plane gameplay, cutout rigs, billboard, karakter 2D dengan props 3D, hybrid 2D/3D, dan 3D-to-sprite. Kamera, depth plane, sorting, collision proxy, lighting, shadow, alpha, dan animasi harus didefinisikan serta diuji.
+
+### Tidak ada klaim otomatis tanpa bukti
+Keempat skill dinaikkan ke metadata 1.6.0. RyuClone tetap fokus pada clean-room product reconstruction dan tidak dipaksa memakai katalog 3D. Agent Skill tidak dapat mengalahkan kebijakan host atau menjamin kepatuhan 100%, tetapi instruksinya kini menuntut bukti dan mengungkapkan blocker secara terbuka.
+
+Dokumentasi utama: [Evidence-gated execution](docs/TECHNIQUE-EXECUTION-v1.6.md), [3D production methods](docs/3D-PRODUCTION-METHODS-v1.6.md), [2.5D production](docs/2.5D-PRODUCTION-v1.6.md), dan [official reference index](docs/OFFICIAL-3D-REFERENCES-v1.6.md).
 
 ## Apa yang berubah di v1.5.0
 
@@ -69,6 +84,14 @@ Pembagian tanggung jawabnya tetap spesifik: RyuDesignBlender menyiapkan aset VFX
 ### Pemantauan task
 
 Protokol watchdog menyediakan pencatatan task, deduplication, heartbeat, dan pemeriksaan berkala dengan interval target 60 detik. Pemantauan hanya berjalan jika host AI dan lingkungan eksekusi mengizinkan proses watcher tetap aktif. Ini bukan jaminan bahwa semua error pada aplikasi eksternal dapat dideteksi atau diperbaiki otomatis.
+
+
+
+Dokumentasi v1.6.0:
+- `docs/TECHNIQUE-EXECUTION-v1.6.md`
+- `docs/3D-PRODUCTION-METHODS-v1.6.md`
+- `docs/2.5D-PRODUCTION-v1.6.md`
+- `docs/OFFICIAL-3D-REFERENCES-v1.6.md`
 
 ## Target visual dan batas kemampuan
 

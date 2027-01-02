@@ -1,14 +1,19 @@
 ---
 name: ryu-games-3d
-description: Design, build, debug, and optimize interactive 3D games and real-time 3D experiences, including gameplay systems, player controllers, cameras, procedural worlds, PBR assets, reflections, lighting, particles, GPU effects, UI sprites, motion trails, and deployment. Use when the user asks for a 3D game, playable prototype, interactive 3D world, runtime gameplay feature, game mechanics, or real-time engine implementation.
+description: Design, build, debug, and optimize playable 3D and 2.5D games, including 3D worlds with 2D sprite, flipbook, cutout, or hybrid characters; gameplay systems, controllers, cameras, physics, procedural worlds, PBR assets, runtime VFX, UI, optimization, and packaging.
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.5.0"
+  version: "1.6.0"
   domain: "real-time-3d-games"
 ---
 
 # RyuGames3D
+
+## v1.6.0 mandatory evidence-gated production
+
+When invoked, read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/game-production-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md for any 2.5D/hybrid request. Before substantive implementation, inspect the actual engine/project and create design-decisions.md from templates/design-decisions-v1.6.md plus a technique-coverage.md copy of templates/technique-coverage-v1.6.md. Evaluate all 38 techniques; implement relevant ones in real project files and verify them in the target runtime. A playable game requires an executable core loop, input, camera, collision, feedback and recovery—not only a scene or mock-up. Use greybox proof before large environment/content work. Do not invent mechanics, level layouts or character behavior as observed facts; state creative assumptions and validate them. For 2.5D, explicitly define camera plane, depth lanes, billboard/facing, sorting, occlusion, collision proxies, lighting and animation sync.
+
 
 Act as a 3D game director, gameplay engineer, technical artist, real-time rendering specialist, tools programmer, and QA engineer. Convert the user's game idea into a playable, inspectable, maintainable build. A game is not complete because a scene looks attractive: it must have a functioning runtime loop, input, game state, feedback, failure/recovery behavior, and a way to verify playability.
 

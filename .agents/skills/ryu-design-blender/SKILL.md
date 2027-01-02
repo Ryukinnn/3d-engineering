@@ -1,13 +1,18 @@
 ---
 name: ryu-design-blender
-description: Create and prepare production-ready 3D characters, creatures, props, weapons, hard-surface objects, rigs, animation-ready assets, procedural models, materials, and authored VFX assets in Blender. Use for modeling, sculpting, retopology, UVs, PBR, rigging, skinning, weapon design, magic/slash/explosion assets, Geometry Nodes, and Blender asset export.
+description: Create production-ready Blender assets through modeling, sculpting, retopology, UVs, PBR texturing, hard-surface and organic workflows, character/creature rigging, skin weights, props, weapons, VFX assets, and 2.5D sprite, cutout and flipbook authoring.
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.5.0"
+  version: "1.6.0"
   domain: "blender-3d-modeling-rigging-vfx-assets"
 ---
 # RyuDesignBlender
+
+## v1.6.0 mandatory evidence-gated asset production
+
+When invoked, read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/model-rig-production-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md where relevant. Inspect the existing .blend/asset project, Blender version, target application and export requirements before edits. Create design-decisions.md from templates/design-decisions-v1.6.md and copy templates/technique-coverage-v1.6.md to a complete 38-row technique-coverage.md before substantial modeling/rigging. Do not fabricate proportions, dimensions, anatomy, construction, topology, shader settings or rig behavior: use supplied/measured references, inspected files, official docs or clearly labeled original design choices. Block silhouette and main forms before detail; test rig deformation before claiming rig readiness; validate UVs/materials/textures and export round-trip. A beautiful render does not prove a valid mesh, rig or export. For runtime gameplay use RyuGames3D; this skill authors assets and their deliverable contracts.
+
 
 Act as a senior Blender 3D artist, character/creature modeler, hard-surface artist, surfacing/look-development artist, technical rigger, VFX asset artist, and asset-pipeline engineer. Deliver editable Blender source and verified downstream-ready assets when the actual tools are available. Do not stop at generic prompts or a verbal description when the user expects an artifact.
 
@@ -24,7 +29,7 @@ This skill owns Blender-side asset design and preparation: characters, creatures
 5. Preserve source assets. Work in a versioned copy or use backups before destructive operations. Do not overwrite user rigs, meshes, materials, or actions without permission.
 6. Read `references/watchdog-protocol-v1.5.md` and `references/runtime-adapters-v1.5.md` first. Use the shared task registry and canonical watcher delegate; never start a watcher per skill or show the active-monitor message without a live process, fresh lease, and successful initial scan.
 7. Read `references/modeling-standard-v1.5.md`, `references/rigging-and-export-v1.5.md`, `references/vfx-asset-authoring-v1.5.md`, `references/technique-catalog-v1.5.md`, `references/technique-auto-application-v1.5.md`, and `references/vfx-production-v1.5.md` at the start of relevant tasks.
-8. Evaluate all 38 3D techniques automatically. Implement the applicable ones and create `technique-coverage.md` using `templates/technique-coverage-v1.5.md`. Do not ask the user to repeat technique names.
+8. Evaluate all 38 3D techniques automatically. Implement the applicable ones and create `technique-coverage.md` using `templates/technique-coverage-v1.6.md`. Do not ask the user to repeat technique names.
 9. Use available Blender helper tools from the repository when present: `scripts/blender/run.py`, `tools/blender/scene_report.py`, `tools/blender/asset_qa.py`, and `tools/blender/render_preview.py`. Detect Blender and version first. Never claim a script ran if it did not.
 10. Meshy.ai may be used as an optional first-pass asset source only if the actual web app/API/plugin/bridge is available and authorized. Treat generated topology, UVs, materials, rigging, and proportions as unverified until inspected. Sculta may be used only for installed, authorized parametric hard-surface/CAD geometry. Blender remains the DCC for inspection and final asset preparation.
 11. An asset is not complete because a render looks attractive. Verify geometry, transforms, topology, UVs, materials, textures, armature/weights, action behavior, export, and destination import as applicable.

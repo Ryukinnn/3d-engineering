@@ -66,8 +66,8 @@ The original 29-item list remains intact (28 unique techniques after consolidati
 HyperFrames and Stitch are optional integrations. Their absence must not block the core 3D animation or game-development workflows. Blender helper scripts are available when this repository is present and Blender itself is installed.
 
 <!-- RYU_V1_4_MATRIX_START -->
-## v1.5.0 automatic implementation contract
-Every 3D task evaluates all 38 techniques automatically: the original 28 unique techniques plus the 10 supplemental techniques below. The agent implements the applicable subset in project files and records `APPLIED`, `NOT_APPLICABLE`, `UNAVAILABLE`, or `DEFERRED` for every entry in a task-level `technique-coverage.md`, including implementation location, verification evidence, and reason/fallback. Users do not need to re-enter technique names. Irrelevant techniques are not forced, but must be explicitly evaluated and given a reason. `/RyuClone` uses a product feature/evidence matrix rather than the 3D technique catalogue. See `TECHNIQUE-AUTO-APPLICATION-v1.5.md` and `TECHNIQUE-EXPANSION-v1.5.md`.
+## v1.6.0 evidence-gated implementation contract
+Every 3D task evaluates all 38 techniques automatically: the original 28 unique techniques plus the 10 supplemental techniques below. The agent implements the applicable subset in project files and records `APPLIED`, `NOT_APPLICABLE`, `UNAVAILABLE`, or `DEFERRED` for every entry in a task-level `technique-coverage.md`, including implementation location, verification evidence, and reason/fallback. Users do not need to re-enter technique names. Irrelevant techniques are not forced, but must be explicitly evaluated and given a reason. `/RyuClone` uses a product feature/evidence matrix rather than the 3D technique catalogue. See `TECHNIQUE-EXECUTION-v1.6.md`, `3D-PRODUCTION-METHODS-v1.6.md`, `2.5D-PRODUCTION-v1.6.md`, and `OFFICIAL-3D-REFERENCES-v1.6.md` for stage gates, evidence, production methods and 2.5D workflows. The v1.5 files remain as historical expansion notes.
 <!-- RYU_V1_4_MATRIX_END -->
 
 <!-- RYU_V1_5_TECHNIQUE_EXPANSION_START -->

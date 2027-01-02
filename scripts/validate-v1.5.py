@@ -37,7 +37,7 @@ def main():
   if not skill.is_file(): fail(f'missing {skill.relative_to(ROOT)}')
   fm,body=frontmatter(skill)
   if fm.get('name')!=slug: fail(f'{slug}: invalid frontmatter name {fm.get("name")}')
-  if fm.get('version')!='1.5.0': fail(f'{slug}: expected version 1.5.0')
+  if fm.get('version') not in ('1.5.0','1.6.0'): fail(f'{slug}: expected compatible version 1.5.0 or 1.6.0')
   if not fm.get('description') or len(fm['description'])>1024: fail(f'{slug}: description missing/too long')
   refs=SKILLS/slug/'references'
   if not refs.is_dir() or not list(refs.glob('*.md')): fail(f'{slug}: references missing')

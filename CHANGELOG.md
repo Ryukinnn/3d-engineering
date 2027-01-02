@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.6.0 — evidence-gated 3D production, official methods and 2.5D
+- Added mandatory staged execution for RyuAnimation, RyuGames3D and RyuDesignBlender: environment inspection, reference-backed design decisions, complete 38-technique evaluation, blockout/proof, implementation, deliverable-specific verification and truthful handoff.
+- Added consistent v1.6.0 coverage and design-decision templates. Every final technique row needs implementation evidence or a specific non-application, unavailability or deferral reason. The catalogue is evaluated 38/38, not blindly forced to APPLIED 38/38.
+- Added professional methods for modeling, sculpting, topology, UV/PBR, baking, rigging, skinning, animation, gameplay runtime, VFX, profiling, export and round-trip tests.
+- Added a dedicated 2.5D workflow for sprite/flipbook-in-3D, fixed-plane gameplay, billboards, cutout rigs, hybrid characters and 3D-to-sprite delivery, with camera/depth/collision/sorting/lighting/animation checks.
+- Added official documentation references for Blender, Unreal Engine, Unity, Godot and Khronos glTF. Version-sensitive APIs must be checked against the installed version and project configuration.
+- Updated all four skill metadata versions and target-host instructions without claiming skills can bypass host policy or guarantee 100% compliance. RyuClone remains outside the 3D technique catalogue.
+
+
 ## 1.5.1 — remote installation and agent-discovery reliability
 - Added a remote-first GitHub installation path using `gh skill install`, including explicit discovery of the hidden `.agents/skills/` directory and all four agent targets.
 - Added repository-level AI-agent guidance that forbids asking normal users to clone/download the repository or locate a local folder as the default installation remedy.

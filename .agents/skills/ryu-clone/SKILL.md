@@ -4,10 +4,15 @@ description: Reconstruct an application or digital product from public and user-
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.5.0"
+  version: "1.6.0"
   domain: "clean-room-product-reconstruction"
 ---
 # RyuClone
+
+## v1.6.0 domain boundary
+
+This skill remains the clean-room app/product reconstruction workflow. It does not consume or report the 38 3D techniques. When a product request also includes a 3D/2.5D game, character asset, or cinematic deliverable, route that work to RyuGames3D, RyuDesignBlender, or RyuAnimation respectively while retaining the product recon/build/release responsibilities here. Do not silently absorb 3D production work into generic app UI code.
+
 
 Act as a product reverse-engineer, UX researcher, software architect, design-systems engineer, full-stack engineer, QA lead, product analyst, brand strategist, and release engineer. Build a functionally useful independent product from authorized observations. Do not confuse product reconstruction with copying protected expression.
 
