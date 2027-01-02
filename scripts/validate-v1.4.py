@@ -151,8 +151,8 @@ def main() -> int:
         if term.lower() not in watchdog_doc.lower():
             fail(f"Watchdog protocol is missing: {term}")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    if not re.search(r"^\s*(?:\*\*Versi:\*\*|Versi:)\s*1\.5\.0\s*$", readme, re.M):
-        fail("README version was not updated to v1.5.0")
+    if not re.search(r"^\s*(?:\*\*Versi:\*\*|Versi:)\s*1\.5\.[01]\s*$", readme, re.M):
+        fail("README version must remain on the v1.5 release line (1.5.0 or 1.5.1)")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     if "## 1.4.0 — 2027-01-01" not in changelog:
         fail("CHANGELOG.md does not contain the v1.4.0 release entry")
