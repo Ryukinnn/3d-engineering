@@ -6,7 +6,7 @@
 
 **A practical toolkit for 3D production and clean-room product reconstruction**
 
-**Versi:** 1.5.0  
+**Versi:** 1.5.1  
 Agent Skills · MIT License
 
 **By Ryukinnn**
@@ -187,4 +187,4 @@ Dokumentasi teknis v1.5.0:
 
 ---
 
-**3D Engineering v1.5.0** · Built by Ryukinnn.
+**3D Engineering v1.5.1** · Built by Ryukinnn.
