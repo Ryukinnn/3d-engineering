@@ -16,7 +16,7 @@ class V160ProductionContractTests(unittest.TestCase):
     def test_all_four_skills_are_v160(self):
         for slug in ('ryu-animation','ryu-games-3d','ryu-design-blender','ryu-clone'):
             body=(SKILLS/slug/'SKILL.md').read_text(encoding='utf-8')
-            self.assertRegex(body,r'(?m)^version:\s*"1\.6\.0"$',slug)
+            self.assertRegex(body,r'(?m)^[ \t]*version:\s*"1\.6\.0"$',slug)
     def test_three_3d_skills_have_common_refs_and_templates(self):
         for slug in ('ryu-animation','ryu-games-3d','ryu-design-blender'):
             base=SKILLS/slug

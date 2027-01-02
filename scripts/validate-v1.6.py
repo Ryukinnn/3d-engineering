@@ -24,7 +24,7 @@ def read(path: Path) -> str:
     return path.read_text(encoding='utf-8')
 
 def version(path: Path) -> str:
-    match=re.search(r'^version:\s*["\']?([0-9.]+)',read(path),re.M)
+    match=re.search(r'^[ \t]*version:\s*["\']?([0-9.]+)',read(path),re.M)
     return match.group(1) if match else ''
 
 def main() -> int:
