@@ -151,10 +151,10 @@ Repository menyediakan skill portable di `.agents/skills/` dan konfigurasi peman
 
 | AI agent | Animasi | Game | Blender Design | Clone |
 |---|---|---|---|---|
-| Claude Code | `/RyuAnimation` | `/RyuGames3D` | `/RyuDesignBlender` | `/RyuClone` |
+| Claude Code | `/ryu-animation` | `/ryu-games-3d` | `/ryu-design-blender` | `/ryu-clone` |
 | Codex | `$ryu-animation` | `$ryu-games-3d` | `$ryu-design-blender` | `$ryu-clone` |
 | Antigravity | `/ryu-animation` | `/ryu-games-3d` | `/ryu-design-blender` | `/ryu-clone` |
-| OpenCode | `/RyuAnimation` | `/RyuGames3D` | `/RyuDesignBlender` | `/RyuClone` |
+| OpenCode | `@ryu-animation` | `@ryu-games-3d` | `@ryu-design-blender` | `@ryu-clone` |
 
 ## Integrasi dan toolchain
 
