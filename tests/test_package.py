@@ -138,5 +138,40 @@ class PackageTests(unittest.TestCase):
         self.assertIn('Ryukinnn', (SKILLS / 'ryu-games-3d' / 'SKILL.md').read_text(encoding='utf-8'))
 
 
+
+    def test_remote_github_install_guide_covers_all_four_agents(self):
+        guide = (ROOT / 'docs/INSTALL-FROM-GITHUB.md').read_text(encoding='utf-8')
+        agents = (ROOT / 'AGENTS.md').read_text(encoding='utf-8')
+        readme = (ROOT / 'README.md').read_text(encoding='utf-8')
+        for marker in (
+            'gh skill install Ryukinnn/3d-engineering',
+            'v2.91.0',
+            'Codex native fallback',
+            '@skill-id',
+            '--all',
+            '--allow-hidden-dirs',
+            '--agent codex',
+            '--agent claude-code',
+            '--agent antigravity',
+            '--agent opencode',
+            '--scope user',
+            '--scope project',
+        ):
+            self.assertIn(marker, guide)
+        self.assertIn('docs/INSTALL-FROM-GITHUB.md', readme)
+        self.assertIn('Do not ask the user to clone/download', agents)
+        self.assertIn('Never bypass sandbox policy', agents)
+        self.assertIn('$skill-installer', agents)
+        self.assertIn('@skill-id', agents)
+
+    def test_auto_installer_backup_and_remote_install_docs_are_consistent(self):
+        bash = (ROOT / 'scripts/install.sh').read_text(encoding='utf-8')
+        ps = (ROOT / 'scripts/install.ps1').read_text(encoding='utf-8')
+        platform = (ROOT / 'docs/PLATFORM-SUPPORT-v1.5.md').read_text(encoding='utf-8')
+        self.assertIn('changed managed folders are still backed up', bash)
+        self.assertIn('changed managed folders are still backed up', ps)
+        self.assertIn('remote installation', platform.lower())
+        self.assertIn("does not install the repository's separate uppercase custom-command alias files", platform.lower())
+
 if __name__ == '__main__':
     unittest.main()

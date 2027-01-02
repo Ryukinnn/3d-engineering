@@ -32,7 +32,7 @@ Targets:
   auto         shared Agent Skills + Claude/OpenCode uppercase command aliases
   all          all supported native skill locations and uppercase command aliases
 
-Existing managed skills/commands are backed up automatically when their contents differ; identical files are skipped.
+Existing managed skills/commands are backed up automatically when their contents differ; identical files are skipped. --force is accepted for compatibility and does not disable backups.
 USAGE
 }
 
@@ -51,6 +51,10 @@ TARGET="$(printf '%s' "$TARGET" | tr '[:upper:]' '[:lower:]')"
 SCOPE="$(printf '%s' "$SCOPE" | tr '[:upper:]' '[:lower:]')"
 case "$TARGET" in auto|codex|claude|antigravity|opencode|all) ;; *) echo "Invalid target: $TARGET" >&2; exit 2 ;; esac
 case "$SCOPE" in project|global) ;; *) echo "Invalid scope: $SCOPE" >&2; exit 2 ;; esac
+
+if (( FORCE )); then
+  echo "Note: --force is retained for compatibility; changed managed folders are still backed up before replacement."
+fi
 
 for skill in ryu-animation ryu-games-3d ryu-design-blender ryu-clone; do
   [[ -d "$SOURCE_ROOT/$skill" ]] || { echo "Missing skill source: $SOURCE_ROOT/$skill" >&2; exit 1; }

@@ -6,7 +6,7 @@
 
 **A practical toolkit for 3D production and clean-room product reconstruction**
 
-**Versi:** 1.5.0  
+**Versi:** 1.5.1  
 Agent Skills · MIT License
 
 **By Ryukinnn**
@@ -87,6 +87,33 @@ Repository menyediakan skill portable di `.agents/skills/` dan konfigurasi peman
 | Antigravity | `/ryu-animation` | `/ryu-games-3d` | `/ryu-design-blender` | `/ryu-clone` |
 | OpenCode | `/RyuAnimation` | `/RyuGames3D` | `/RyuDesignBlender` | `/RyuClone` |
 
+## Install langsung dari GitHub
+
+Pengguna baru **tidak perlu meng-clone repository, mengunduh ZIP, atau mencari folder skill secara manual**. Jalur utama adalah memasang empat Agent Skill langsung dari GitHub memakai GitHub CLI. Panduan lengkap ada di [Install from GitHub](docs/INSTALL-FROM-GITHUB.md).
+
+Butuh GitHub CLI **v2.91.0 atau lebih baru** (fitur `gh skill` masih berstatus public preview). Contoh instalasi global untuk Codex:
+
+```bash
+gh skill install Ryukinnn/3d-engineering --all --allow-hidden-dirs --agent codex --scope user
+```
+
+Ganti `codex` dengan `claude-code`, `antigravity`, atau `opencode` untuk host lain. Untuk instalasi yang hanya berlaku pada workspace aktif, gunakan `--scope project`. Opsi `--all` mengambil keempat skill; `--allow-hidden-dirs` membuat CLI menemukan sumber di `.agents/skills/`.
+
+| Host | ID agent untuk installer | Pemanggilan skill native |
+|---|---|---|
+| Codex | `codex` | `$ryu-animation`, `$ryu-games-3d`, `$ryu-design-blender`, `$ryu-clone` |
+| Claude Code | `claude-code` | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
+| Antigravity | `antigravity` | `/ryu-animation`, `/ryu-games-3d`, `/ryu-design-blender`, `/ryu-clone` |
+| OpenCode | `opencode` | `@ryu-animation`, `@ryu-games-3d`, `@ryu-design-blender`, `@ryu-clone` |
+
+**Khusus Codex:** jika GitHub CLI tidak tersedia atau tidak sesuai dengan lingkungan, Codex juga memiliki skill bawaan `$skill-installer`. Minta skill tersebut memasang empat skill dari repository GitHub ini, dengan ID `ryu-animation`, `ryu-games-3d`, `ryu-design-blender`, dan `ryu-clone`. Jalur ini tetap mengikuti izin jaringan dan penulisan file dari host; bukan mekanisme untuk melewati sandbox.
+
+`gh skill install` memasang skill native, bukan alias command kustom `/RyuAnimation` dan sejenisnya. Alias uppercase Claude Code/OpenCode tetap disediakan untuk penggunaan repository dan installer proyek. Instalasi remote tidak memerlukan alias tersebut.
+
+**Memperbarui instalasi yang sudah ada:** tinjau perubahan lokal terlebih dahulu. Bila skill sebelumnya dipasang melalui GitHub CLI dan memiliki metadata sumber, gunakan `gh skill update`. Untuk mengganti instalasi lama yang tidak memiliki metadata sumber, jalankan ulang perintah instalasi dengan `--force` hanya setelah menyetujui bahwa file inti skill yang ada akan ditimpa. Jangan gunakan `--force` tanpa meninjau perubahan lokal.
+
+Jika agent menolak eksekusi terminal, jangan beralih otomatis ke full clone dan jangan meminta pengguna menyediakan path lokal. Minta izin menjalankan perintah remote install yang spesifik bila host menyediakan mekanisme persetujuan; jika kebijakan host tetap melarangnya, jelaskan batasan itu dan gunakan UI instalasi resmi yang tersedia. Skill tidak dapat melewati kebijakan sandbox host.
+
 ## Integrasi dan toolchain
 
 | Tool / layanan | Peran dalam workflow |
@@ -129,7 +156,9 @@ Setiap skill memiliki `SKILL.md` sebagai entry point, dengan references, templat
 
 ## Instalasi dan validasi
 
-Jalankan installer yang tersedia di repository dan pilih host AI yang digunakan. Installer Bash dan PowerShell dapat dijalankan ulang: skill yang isinya identik akan dilewati, sedangkan folder skill atau alias yang berbeda dicadangkan otomatis sebelum diperbarui. Kamu tidak perlu menambahkan `--force` / `-Force` hanya karena dua skill lama sudah terpasang. Setelah instalasi atau perubahan, jalankan pemeriksaan dari root repository:
+Untuk pengguna umum, mulai dari [instalasi langsung GitHub](docs/INSTALL-FROM-GITHUB.md). Installer Bash/PowerShell di bawah ini ditujukan untuk maintainer atau pengguna yang **sudah** memiliki salinan repository di workspace; ini bukan prasyarat instalasi.
+
+Validasi paket dari root repository:
 
 ```bash
 python scripts/validate.py
@@ -158,4 +187,4 @@ Dokumentasi teknis v1.5.0:
 
 ---
 
-**3D Engineering v1.5.0** · Built by Ryukinnn.
+**3D Engineering v1.5.1** · Built by Ryukinnn.

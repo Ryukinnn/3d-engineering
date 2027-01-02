@@ -9,6 +9,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+if ($Force) { Write-Host 'Note: -Force is retained for compatibility; changed managed folders are still backed up before replacement.' }
 $RepoRoot = Split-Path -Parent $PSScriptRoot
 $SourceRoot = Join-Path $RepoRoot '.agents/skills'
 $ClaudeCommandSource = Join-Path $RepoRoot '.claude/commands'
