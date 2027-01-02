@@ -147,14 +147,14 @@ Agent Skill memberi instruksi, workflow, pemeriksaan, dan helper tools. Skill ti
 
 ## Dukungan AI agent
 
-Repository menyediakan skill portable di `.agents/skills/` dan konfigurasi pemanggilan untuk host yang didukung. Gunakan mekanisme native host karena bentuk pemanggilan dapat berbeda.
+Repository menyediakan skill portable di `.agents/skills/` dan konfigurasi pemanggilan untuk host yang didukung. Gunakan mekanisme native host karena bentuk pemanggilan dapat berbeda. Tabel di bawah mempertahankan alias command lokal yang disediakan repository; untuk instalasi remote melalui `gh skill install`, gunakan nama skill native pada tabel instalasi di atas. Claude Code dan OpenCode memiliki kedua jalur tersebut.
 
 | AI agent | Animasi | Game | Blender Design | Clone |
 |---|---|---|---|---|
-| Claude Code | `/ryu-animation` | `/ryu-games-3d` | `/ryu-design-blender` | `/ryu-clone` |
+| Claude Code | `/RyuAnimation` | `/RyuGames3D` | `/RyuDesignBlender` | `/RyuClone` |
 | Codex | `$ryu-animation` | `$ryu-games-3d` | `$ryu-design-blender` | `$ryu-clone` |
 | Antigravity | `/ryu-animation` | `/ryu-games-3d` | `/ryu-design-blender` | `/ryu-clone` |
-| OpenCode | `@ryu-animation` | `@ryu-games-3d` | `@ryu-design-blender` | `@ryu-clone` |
+| OpenCode | `/RyuAnimation` | `/RyuGames3D` | `/RyuDesignBlender` | `/RyuClone` |
 
 ## Integrasi dan toolchain
 
