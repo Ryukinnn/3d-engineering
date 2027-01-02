@@ -20,5 +20,7 @@ jobs:
         run: python scripts/validate-v1.5.py
       - name: Validate v1.6 evidence-gated production
         run: python scripts/validate-v1.6.py
+      - name: Validate v1.7 impact animation system
+        run: python scripts/validate-v1.7.py
       - name: Run tests
         run: python -m unittest discover -s tests -v
