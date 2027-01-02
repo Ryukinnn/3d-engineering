@@ -11,6 +11,9 @@ Read the portable Agent Skill `ryu-animation` and its `SKILL.md` before acting. 
 
 
 
+## v1.7.0 impact-animation requirement
+For every animation task, read the portable skill's impact-animation-v1.7.md reference and evaluate all 16 techniques. For impact-oriented requests, create task-local copies of impact-sequence-brief-v1.7.md and impact-sequence-coverage-v1.7.md, implement the complete 16-layer impact stack in real scene/timeline artifacts by default, and record object/track/system names, frames and evidence. Use deterministic authored/procedural fallbacks if a native solver is unavailable. Do not claim unrun simulations or renders. For genuinely non-impact requests, document why the impact stack is not activated; do not add irrelevant destruction. Read impact-animation-sources-v1.7.md and verify actual DCC/engine versions and capabilities.
+
 ## v1.6.0 execution requirement
 Before substantial 3D work, read the portable skill's complete SKILL.md, references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/official-3d-references-v1.6.md and its domain method. Use references/2.5d-production-v1.6.md for any 2.5D/hybrid task. Create task-local copies of templates/design-decisions-v1.6.md and templates/technique-coverage-v1.6.md. Evaluate all 38 techniques, implement relevant ones in actual project artifacts and verify each APPLIED entry. Do not invent design/reference facts or claim unrun render, playtest, export or tests. Do not force irrelevant techniques.
 

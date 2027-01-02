@@ -4,11 +4,16 @@ description: Design, build, debug, and optimize playable 3D and 2.5D games, incl
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.6.0"
+  version: "1.7.0"
   domain: "real-time-3d-games"
 ---
 
 # RyuGames3D
+
+## v1.7.0 release boundary
+
+The v1.7.0 release adds a dedicated 16-technique impact-animation system to RyuAnimation. This game skill remains responsible for interactive/runtime gameplay feedback and physics; use RyuAnimation for authored cinematic impact shots and cutscenes, and pair the skills only when both deliverables are requested. Do not claim a runtime game implements the authored 16-layer cinematic stack merely because the animation reference exists.
+
 
 ## v1.6.0 deep reasoning, internet research and real-life default
 

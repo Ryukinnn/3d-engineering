@@ -4,10 +4,15 @@ description: Reconstruct an application or digital product from public and user-
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.6.0"
+  version: "1.7.0"
   domain: "clean-room-product-reconstruction"
 ---
 # RyuClone
+
+## v1.7.0 release boundary
+
+The v1.7.0 impact-animation expansion belongs to RyuAnimation. RyuClone remains a clean-room digital-product workflow and does not adopt the 16 animation techniques or the 3D technique catalogue.
+
 
 ## v1.6.0 domain boundary
 

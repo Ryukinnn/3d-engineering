@@ -4,10 +4,15 @@ description: Create production-ready Blender assets through modeling, sculpting,
 license: MIT
 metadata:
   author: Ryukinnn
-  version: "1.6.0"
+  version: "1.7.0"
   domain: "blender-3d-modeling-rigging-vfx-assets"
 ---
 # RyuDesignBlender
+
+## v1.7.0 release boundary
+
+The v1.7.0 impact-animation expansion is owned by RyuAnimation. RyuDesignBlender may prepare fracture-ready meshes, debris fragments, impact surfaces, collision proxies, rigs and VFX source assets when requested, but it does not claim the 16 animation techniques are implemented by asset preparation alone. Route authored impact shots and their timeline/simulation integration to RyuAnimation.
+
 
 ## v1.6.0 deep reasoning, internet research and real-life default
 

@@ -41,6 +41,10 @@ Use lower samples, resolution, volume steps, particle count, and reflection upda
 
 Inspect: first/last frames, brightest/darkest frames, fast motion, contact, shot transitions, volumes, particle bursts, alpha edges, and loop seam. Verify final duration from frame count and FPS. Open/decode the output and inspect representative frames; do not rely only on process exit code.
 
+## Impact-sequence extension (v1.7.0)
+
+When any shot contains a strike, hit, collision, fall, landing, blast, knockback, break, collapse or destructive contact, use references/impact-animation-v1.7.md as a required production stage. Build one shared impact event, stage the anticipation/contact/reaction/propagation/break/secondary-contact/settle phases, and track all 16 techniques in impact-sequence-coverage.md. Do not collapse distinct layers into one generic explosion. Verify contact, force/weight, character acting, receiver response, debris, dust, fracture, shockwave, optical distortion, displaced props, camera return and causally triggered secondary impacts.
+
 ## 8. Handoff
 
 Provide the source scene/project, final export, settings, render command, asset provenance, validation summary, and known limitations. A clear “not run” is better than a false pass.

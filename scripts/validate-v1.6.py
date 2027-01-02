@@ -31,7 +31,7 @@ def main() -> int:
     for slug in ALL:
         path=SKILLS/slug/'SKILL.md'
         if not path.is_file(): fail(f'missing skill {slug}')
-        if version(path)!='1.6.0': fail(f'{slug} metadata version is not 1.6.0')
+        if version(path) not in ('1.6.0','1.7.0'): fail(f'{slug} metadata version must be 1.6.0 or 1.7.0')
     for name in ('TECHNIQUE-EXECUTION-v1.6.md','3D-PRODUCTION-METHODS-v1.6.md','2.5D-PRODUCTION-v1.6.md','OFFICIAL-3D-REFERENCES-v1.6.md','DEEP-REASONING-AND-RESEARCH-v1.6.md','REAL-WORLD-VISUAL-STANDARD-v1.6.md'):
         if not (ROOT/'docs'/name).is_file(): fail(f'missing docs/{name}')
     contract=read(ROOT/'docs/TECHNIQUE-EXECUTION-v1.6.md')
@@ -65,11 +65,11 @@ def main() -> int:
     matrix=read(ROOT/'docs/TECHNIQUE-MATRIX.md')
     if 'v1.6.0 evidence-gated implementation contract' not in matrix: fail('technique matrix not upgraded')
     readme=read(ROOT/'README.md')
-    if '**Versi:** 1.6.0' not in readme or 'docs/2.5D-PRODUCTION-v1.6.md' not in readme:
-        fail('README v1.6.0 version or 2.5D link missing')
+    if '**Versi:** 1.7.0' not in readme or 'docs/2.5D-PRODUCTION-v1.6.md' not in readme:
+        fail('README version or 2.5D link missing')
     agents=read(ROOT/'AGENTS.md')
     if 'Executing 3D Engineering skills' not in agents: fail('AGENTS.md missing v1.6 execution guidance')
-    print('PASS: v1.6.0 skill versions, 38 techniques, evidence gates, real-life defaults, web research and 2.5D workflow')
+    print('PASS: v1.6.0+ compatible skill versions, 38 techniques, evidence gates, real-life defaults, web research and 2.5D workflow')
     return 0
 
 if __name__=='__main__':

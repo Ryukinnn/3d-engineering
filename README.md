@@ -6,7 +6,7 @@
 
 **A practical toolkit for 3D production and clean-room product reconstruction**
 
-**Versi:** 1.6.0  
+**Versi:** 1.7.0  
 Agent Skills · MIT License
 
 **By Ryukinnn**
@@ -21,7 +21,7 @@ Setiap skill punya ruang kerja dan tanggung jawab sendiri. Tujuannya sederhana: 
 
 | Skill | ID | Fokus |
 |---|---|---|
-| **RyuAnimation** | `ryu-animation` | Animasi karakter dan objek, cinematic, camera work, motion design, lighting, look development, simulasi, compositing, dan render video. |
+| **RyuAnimation** | `ryu-animation` | Animasi karakter dan objek, cinematic, impact/hit reaction, anticipation, physics-based motion, shockwave, debris, dust, ground cracking, destruction, camera work, VFX, compositing, dan render video. |
 | **RyuGames3D** | `ryu-games-3d` | Game 3D/2.5D interaktif: gameplay systems, player controller, physics, collision, world building, runtime VFX, UI, optimisasi, dan build. |
 | **RyuDesignBlender** | `ryu-design-blender` | Modeling dan sculpting, retopology, UV, PBR materials, character creation, armature, skin weights, rigging, props, weapons, serta VFX assets. |
 | **RyuClone** | `ryu-clone` | Analisis produk dan rekonstruksi aplikasi secara clean-room: feature mapping, architecture, design system, implementation, backend, testing, parity, feedback, dan release preparation. |
@@ -75,6 +75,35 @@ Ganti `codex` dan `user` sesuai host serta scope yang dipilih. Pastikan daftar m
 
 Untuk pekerjaan 3D, skill akan menentukan engine atau tool yang sesuai dengan jenis output. Animasi dan game tidak otomatis diasumsikan sebagai proyek website atau browser. Pilihan engine ditentukan berdasarkan kebutuhan proyek; pilihan `Other` tersedia untuk toolchain khusus.
 
+## Apa yang berubah di v1.7.0
+
+### Sistem Impact Animation — 16 teknik khusus
+
+RyuAnimation kini memiliki sistem khusus untuk rangkaian benturan dan kehancuran. Keenam belas tekniknya adalah:
+
+1. Impact Animation
+2. Impact Reaction
+3. Hit Reaction
+4. Anticipation & Follow-Through
+5. Force & Weight Animation
+6. Secondary Motion
+7. Camera Shake
+8. Shockwave Effect
+9. Environmental Interaction
+10. Debris Simulation
+11. Dust Explosion
+12. Ground Cracking
+13. Pressure Wave Distortion
+14. Object Displacement
+15. Destruction Simulation
+16. Secondary Impact Effect
+
+Seluruh 16 teknik dievaluasi pada setiap tugas animasi. Ketika brief meminta pukulan, benturan, jatuh, landing, ledakan, knockback, tabrakan atau destruction, AI diarahkan untuk menerapkan seluruh 16 lapisan sebagai satu rangkaian yang saling terhubung dan mencatat objek, track, sistem, frame serta bukti implementasinya. Untuk animasi non-impact, AI tidak menyisipkan kehancuran yang tidak relevan; seluruh teknik tetap dievaluasi dan alasan tidak digunakannya dicatat.
+
+Sistem ini membedakan reaksi tubuh karakter dari respons objek/lingkungan, shockwave yang terlihat dari distorsi refraksi, serta simulasi debris dari proses pecahnya struktur. Jika solver native tidak tersedia, AI diarahkan membuat alternatif keyframed/procedural/shader yang benar-benar terhubung ke scene—bukan mengklaim simulasi yang tidak dijalankan.
+
+Dokumentasi: [Impact Animation v1.7.0](docs/IMPACT-ANIMATION-v1.7.md).
+
 ## Apa yang berubah di v1.6.0
 
 ### Produksi 3D berbasis bukti
@@ -96,7 +125,7 @@ Untuk proyek 3D baru, arah visual default diperkuat menjadi **natural real-life 
 
 Dokumen v1.6.0 menambahkan protokol penalaran bertahap dan adversarial QA. "Penalaran tak terbatas" tidak dijanjikan secara harfiah; yang ditingkatkan adalah kedalaman analisis sesuai kompleksitas, pembuktian keputusan, iterasi, dan pelaporan keterbatasan. Bila akses internet tidak tersedia, AI harus mengatakannya dan tidak boleh mengarang referensi. Gaya eksplisit pengguna tetap menjadi prioritas. Default real-life berlaku untuk produksi 3D; RyuClone tidak dipaksa menjadikan UI aplikasi photorealistic.
 
-Dokumentasi tambahan: [Deep reasoning & internet research](docs/DEEP-REASONING-AND-RESEARCH-v1.6.md) dan [Real-world visual standard](docs/REAL-WORLD-VISUAL-STANDARD-v1.6.md).
+Dokumentasi tambahan: [Deep reasoning & internet research](docs/DEEP-REASONING-AND-RESEARCH-v1.6.md), [Real-world visual standard](docs/REAL-WORLD-VISUAL-STANDARD-v1.6.md), dan [Impact Animation v1.7.0](docs/IMPACT-ANIMATION-v1.7.md).
 
 ## Apa yang berubah di v1.5.0
 
@@ -132,6 +161,9 @@ Pembagian tanggung jawabnya tetap spesifik: RyuDesignBlender menyiapkan aset VFX
 Protokol watchdog menyediakan pencatatan task, deduplication, heartbeat, dan pemeriksaan berkala dengan interval target 60 detik. Pemantauan hanya berjalan jika host AI dan lingkungan eksekusi mengizinkan proses watcher tetap aktif. Ini bukan jaminan bahwa semua error pada aplikasi eksternal dapat dideteksi atau diperbaiki otomatis.
 
 
+
+Dokumentasi v1.7.0:
+- docs/IMPACT-ANIMATION-v1.7.md
 
 Dokumentasi v1.6.0:
 - `docs/TECHNIQUE-EXECUTION-v1.6.md`
@@ -229,4 +261,4 @@ Dokumentasi teknis v1.5.0:
 
 ---
 
-**3D Engineering v1.6.0** · Built by Ryukinnn.
+**3D Engineering v1.7.0** · Built by Ryukinnn.
