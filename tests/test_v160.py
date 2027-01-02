@@ -62,7 +62,7 @@ class V160ProductionContractTests(unittest.TestCase):
         body=(ROOT/'docs/DEEP-REASONING-AND-RESEARCH-v1.6.md').read_text(encoding='utf-8')
         for marker in ('does not promise literally unlimited reasoning','publication/update/access dates',
                        'image thumbnails are discovery leads','Stop when acceptance criteria pass',
-                       'Do not invent citations'):
+                       'Never invent citations'):
             self.assertIn(marker,body)
     def test_realism_standard_preserves_user_style_and_2_5d(self):
         body=(ROOT/'docs/REAL-WORLD-VISUAL-STANDARD-v1.6.md').read_text(encoding='utf-8').casefold()
