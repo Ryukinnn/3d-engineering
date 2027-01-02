@@ -52,6 +52,14 @@ Keempat skill dinaikkan ke metadata 1.6.0. RyuClone tetap fokus pada clean-room 
 
 Dokumentasi utama: [Evidence-gated execution](docs/TECHNIQUE-EXECUTION-v1.6.md), [3D production methods](docs/3D-PRODUCTION-METHODS-v1.6.md), [2.5D production](docs/2.5D-PRODUCTION-v1.6.md), dan [official reference index](docs/OFFICIAL-3D-REFERENCES-v1.6.md).
 
+### Penalaran mendalam, riset internet dan default real-life
+
+Untuk proyek 3D baru, arah visual default diperkuat menjadi **natural real-life / photorealistic** kecuali pengguna meminta gaya lain. AI diarahkan untuk meneliti referensi visual dunia nyata dan dokumentasi teknis resmi melalui browser/search yang tersedia, mencatat sumber dan tanggalnya, membandingkan pendekatan, menguji asumsi lewat blockout/greybox/animatic, lalu melakukan self-review sebelum menyelesaikan project.
+
+Dokumen v1.6.0 menambahkan protokol penalaran bertahap dan adversarial QA. "Penalaran tak terbatas" tidak dijanjikan secara harfiah; yang ditingkatkan adalah kedalaman analisis sesuai kompleksitas, pembuktian keputusan, iterasi, dan pelaporan keterbatasan. Bila akses internet tidak tersedia, AI harus mengatakannya dan tidak boleh mengarang referensi. Gaya eksplisit pengguna tetap menjadi prioritas. Default real-life berlaku untuk produksi 3D; RyuClone tidak dipaksa menjadikan UI aplikasi photorealistic.
+
+Dokumentasi tambahan: [Deep reasoning & internet research](docs/DEEP-REASONING-AND-RESEARCH-v1.6.md) dan [Real-world visual standard](docs/REAL-WORLD-VISUAL-STANDARD-v1.6.md).
+
 ## Apa yang berubah di v1.5.0
 
 ### Empat skill dengan batas produksi yang lebih jelas

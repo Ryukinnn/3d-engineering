@@ -32,7 +32,7 @@ def main() -> int:
         path=SKILLS/slug/'SKILL.md'
         if not path.is_file(): fail(f'missing skill {slug}')
         if version(path)!='1.6.0': fail(f'{slug} metadata version is not 1.6.0')
-    for name in ('TECHNIQUE-EXECUTION-v1.6.md','3D-PRODUCTION-METHODS-v1.6.md','2.5D-PRODUCTION-v1.6.md','OFFICIAL-3D-REFERENCES-v1.6.md'):
+    for name in ('TECHNIQUE-EXECUTION-v1.6.md','3D-PRODUCTION-METHODS-v1.6.md','2.5D-PRODUCTION-v1.6.md','OFFICIAL-3D-REFERENCES-v1.6.md','DEEP-REASONING-AND-RESEARCH-v1.6.md','REAL-WORLD-VISUAL-STANDARD-v1.6.md'):
         if not (ROOT/'docs'/name).is_file(): fail(f'missing docs/{name}')
     contract=read(ROOT/'docs/TECHNIQUE-EXECUTION-v1.6.md')
     for marker in ('Gate 0','Gate 1','Gate 2','Gate 3','Gate 4','Gate 5','Gate 6','Gate 7',
@@ -42,7 +42,9 @@ def main() -> int:
         base=SKILLS/slug
         required=('references/technique-execution-v1.6.md','references/production-methods-v1.6.md',
                   'references/2.5d-production-v1.6.md','references/official-3d-references-v1.6.md',
-                  'templates/technique-coverage-v1.6.md','templates/design-decisions-v1.6.md')
+                  'templates/technique-coverage-v1.6.md','templates/design-decisions-v1.6.md',
+                  'templates/research-log-v1.6.md','references/deep-reasoning-and-research-v1.6.md',
+                  'references/real-world-visual-standard-v1.6.md')
         for name in required:
             if not (base/name).is_file(): fail(f'{slug}: missing {name}')
         coverage=read(base/'templates/technique-coverage-v1.6.md')
@@ -51,7 +53,8 @@ def main() -> int:
         rows=[line for line in coverage.splitlines() if line.startswith('| ') and line.count('|')>=7]
         if len(rows)!=39: fail(f'{slug}: expected header plus 38 technique rows, found {len(rows)}')
         skill=read(base/'SKILL.md')
-        for marker in ('technique-execution-v1.6.md','design-decisions-v1.6.md','technique-coverage','2.5d-production-v1.6.md','38'):
+        for marker in ('technique-execution-v1.6.md','design-decisions-v1.6.md','technique-coverage','2.5d-production-v1.6.md','deep-reasoning-and-research-v1.6.md',
+                       'real-world-visual-standard-v1.6.md','research-log-v1.6.md','real-life','38'):
             if marker.casefold() not in skill.casefold(): fail(f'{slug}: SKILL.md missing {marker}')
     twod=read(ROOT/'docs/2.5D-PRODUCTION-v1.6.md')
     for marker in ('Sprite3D','AnimatedSprite3D','Paper2D','Flipbook','SpriteRenderer','depth','collision','sorting','billboard'):
@@ -66,7 +69,7 @@ def main() -> int:
         fail('README v1.6.0 version or 2.5D link missing')
     agents=read(ROOT/'AGENTS.md')
     if 'Executing 3D Engineering skills' not in agents: fail('AGENTS.md missing v1.6 execution guidance')
-    print('PASS: v1.6.0 skill versions, 38-entry evidence templates, stage gates, 2.5D workflow and official references')
+    print('PASS: v1.6.0 skill versions, 38 techniques, evidence gates, real-life defaults, web research and 2.5D workflow')
     return 0
 
 if __name__=='__main__':

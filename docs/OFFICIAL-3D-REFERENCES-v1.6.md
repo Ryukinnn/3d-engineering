@@ -41,3 +41,17 @@ Research snapshot: 2027-01-02. These are primary vendor/specification sources, n
 3. Record the exact page/section in design-decisions.md or technique-coverage.md.
 4. Separate official feature capability from project availability (plugin, renderer, license, platform and permissions).
 5. Recheck official docs when a page moves or an API may have changed; do not silently rely on deprecated examples.
+
+
+## Real-world plausibility and physical reference research
+
+- [Unreal Engine — Physical Lighting Units](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-physical-lighting-units-in-unreal-engine) — measurable units such as lux, candela, lumen, EV100 and nits. Use measured values only when scene context and project support are known.
+- [Unreal Engine — Light a Scene](https://dev.epicgames.com/documentation/en-us/unreal-engine/artist-02-light-a-scene) — environment and localized sources such as sun/sky, bulbs, flashlights and area lights.
+- [Khronos — Physically Based Rendering in glTF](https://www.khronos.org/gltf/pbr) — base color, metallic, roughness and normal-map concepts.
+- [Khronos — glTF 2.0 Specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) — normative material model, texture semantics and color-space rules.
+- [Godot — Sprite3D](https://docs.godotengine.org/en/stable/classes/class_sprite3d.html) and [AnimatedSprite3D](https://docs.godotengine.org/en/stable/classes/class_animatedsprite3d.html) — official 2D texture and frame-animation nodes in 3D.
+- [Godot — 2D in 3D](https://docs.godotengine.org/en/stable/tutorials/3d/introduction_to_3d.html) — fixed-camera hybrid scenes, parallax, lighting and shadows.
+- [Unreal Engine 5.9 — IK Rig](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-ik-rig) — solvers, pose adjustment and retargeting.
+- [Unreal Engine 5.9 — Control Rig](https://dev.epicgames.com/documentation/unreal-engine/control-rig-in-unreal-engine) — in-engine rig authoring and animation workflows.
+
+These are technical sources, not substitutes for subject-specific visual references. Research the exact object, creature, location, material or motion and record the original source and access date.

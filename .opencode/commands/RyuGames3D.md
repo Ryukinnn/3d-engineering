@@ -16,3 +16,7 @@ Before substantial 3D work, read the portable skill's complete SKILL.md, referen
 
 User request:
 $ARGUMENTS
+
+
+## v1.6.0 deep reasoning and research
+Before major 3D work, read the selected skill's references/deep-reasoning-and-research-v1.6.md and references/real-world-visual-standard-v1.6.md. Research real-world visual/physical references and matching official technical docs online when authorized browsing is available; create task-local research-log.md from templates/research-log-v1.6.md. Default new 3D work to grounded real-life/photorealistic visuals unless the user specifies another style. Compare options, challenge assumptions, proof early and perform adversarial QA. Never invent sources or claim literal unlimited reasoning; disclose unavailable browsing and assumptions.

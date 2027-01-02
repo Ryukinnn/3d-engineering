@@ -10,6 +10,15 @@ metadata:
 
 # RyuAnimation
 
+## v1.6.0 deep reasoning, internet research and real-life default
+
+For every new animation project or substantial new visual/technical feature, use the host's authorized browser/search capability to research both (1) real-world visual/motion references and (2) official technical documentation for the detected DCC/renderer/version. Record source URLs, publisher, publication/update/access dates, what each source proves and what it cannot prove in a task-local research-log.md copied from templates/research-log-v1.6.md. Open primary source pages; search snippets or image thumbnails are discovery leads, not evidence. Compare credible approaches, challenge assumptions, create an animatic/lighting/pose proof, inspect it, and revise before expensive polish.
+
+The default look for a new 3D animation is natural, grounded real-life / photorealistic presentation, unless the user explicitly requests another art direction. Ground lens, exposure, lighting, materials, environmental context, proportions and motion in actual references. Do not equate realism with random dirt, noise, bloom or detail. Keep 2.5D/hand-drawn styles when requested.
+
+Follow references/deep-reasoning-and-research-v1.6.md and references/real-world-visual-standard-v1.6.md. Use analysis and verification in proportion to task complexity; do not claim literal unlimited reasoning, expose private scratch work, invent sources or state certainty without proof. If web access is unavailable, record the restriction and disclose assumptions instead of fabricating research.
+
+
 ## v1.6.0 mandatory evidence-gated production
 
 When invoked, read references/technique-execution-v1.6.md, references/production-methods-v1.6.md, references/animation-methods-v1.6.md, references/official-3d-references-v1.6.md, and references/2.5d-production-v1.6.md when sprites, flipbooks or hybrid shots are relevant. Before substantial scene/model work, create design-decisions.md from templates/design-decisions-v1.6.md and technique-coverage.md by copying templates/technique-coverage-v1.6.md. Inspect the actual project, engine/DCC and tool availability; do not invent design details or call a prompt a completed artifact. Apply every relevant technique to real scene, animation, material, camera, render or script data and verify it. This skill owns authored animation/video; 2.5D gameplay/runtime belongs to RyuGames3D, with asset authoring shared with RyuDesignBlender. Use a blockout/animatic or representative pose/render to resolve high-impact uncertainty before expensive polish. Never claim a render/video exists without checking the encoded output.
